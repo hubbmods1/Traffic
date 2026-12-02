@@ -1,0 +1,4961 @@
+[
+  {
+    "key": "mesh_000014",
+    "mesh_index": 14,
+    "name": "OBJ461_SUB17",
+    "material": "Concrete_Block_8x8_Gray2",
+    "node_type": "MESH",
+    "vertices": 15,
+    "triangles": 18,
+    "bounds_min": [
+      -456.8965,
+      -0.526,
+      -551.9929
+    ],
+    "bounds_max": [
+      -392.8333,
+      2.1452,
+      -515.585
+    ]
+  },
+  {
+    "key": "mesh_000056",
+    "mesh_index": 56,
+    "name": "1ROAD9_SUB38",
+    "material": "grafiti_3",
+    "node_type": "MESH",
+    "vertices": 6,
+    "triangles": 4,
+    "bounds_min": [
+      -275.3862,
+      -2.1465,
+      717.02
+    ],
+    "bounds_max": [
+      -272.8603,
+      0.6235,
+      724.8266
+    ]
+  },
+  {
+    "key": "mesh_000057",
+    "mesh_index": 57,
+    "name": "1ROAD9_SUB37",
+    "material": "garages5",
+    "node_type": "MESH",
+    "vertices": 349,
+    "triangles": 211,
+    "bounds_min": [
+      -371.9604,
+      -2.1465,
+      736.8555
+    ],
+    "bounds_max": [
+      -279.4059,
+      0.6235,
+      750.6295
+    ]
+  },
+  {
+    "key": "mesh_000058",
+    "mesh_index": 58,
+    "name": "1ROAD9_SUB36",
+    "material": "secretwall",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      -360.8293,
+      -2.1465,
+      712.4009
+    ],
+    "bounds_max": [
+      -359.4812,
+      0.6235,
+      718.8851
+    ]
+  },
+  {
+    "key": "mesh_000059",
+    "mesh_index": 59,
+    "name": "1ROAD9_SUB35",
+    "material": "garage_doors",
+    "node_type": "MESH",
+    "vertices": 272,
+    "triangles": 164,
+    "bounds_min": [
+      -359.4812,
+      -2.1465,
+      712.4009
+    ],
+    "bounds_max": [
+      -285.4747,
+      0.6235,
+      727.7339
+    ]
+  },
+  {
+    "key": "mesh_000060",
+    "mesh_index": 60,
+    "name": "1ROAD9_SUB34",
+    "material": "Material_201",
+    "node_type": "MESH",
+    "vertices": 46,
+    "triangles": 36,
+    "bounds_min": [
+      -279.203,
+      -2.1465,
+      724.8266
+    ],
+    "bounds_max": [
+      -275.3596,
+      0.6235,
+      750.5704
+    ]
+  },
+  {
+    "key": "mesh_000061",
+    "mesh_index": 61,
+    "name": "1ROAD9_SUB33",
+    "material": "GarageDoors_7",
+    "node_type": "MESH",
+    "vertices": 16,
+    "triangles": 8,
+    "bounds_min": [
+      -285.6253,
+      -2.1465,
+      721.5262
+    ],
+    "bounds_max": [
+      -282.3561,
+      0.211,
+      722.6188
+    ]
+  },
+  {
+    "key": "mesh_000062",
+    "mesh_index": 62,
+    "name": "1ROAD9_SUB32",
+    "material": "GarageDoors_6",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      -293.4496,
+      -2.1465,
+      719.0696
+    ],
+    "bounds_max": [
+      -290.0589,
+      0.1744,
+      720.1404
+    ]
+  },
+  {
+    "key": "mesh_000063",
+    "mesh_index": 63,
+    "name": "1ROAD9_SUB31",
+    "material": "GarageDoors_5",
+    "node_type": "MESH",
+    "vertices": 16,
+    "triangles": 8,
+    "bounds_min": [
+      -367.6371,
+      -2.1465,
+      713.0358
+    ],
+    "bounds_max": [
+      -296.2404,
+      0.1635,
+      738.166
+    ]
+  },
+  {
+    "key": "mesh_000064",
+    "mesh_index": 64,
+    "name": "1ROAD9_SUB30",
+    "material": "brick3",
+    "node_type": "MESH",
+    "vertices": 23,
+    "triangles": 21,
+    "bounds_min": [
+      -354.4576,
+      0.2235,
+      699.8553
+    ],
+    "bounds_max": [
+      -275.3862,
+      0.6235,
+      724.8266
+    ]
+  },
+  {
+    "key": "mesh_000065",
+    "mesh_index": 65,
+    "name": "1ROAD9_SUB29",
+    "material": "grafitimain",
+    "node_type": "MESH",
+    "vertices": 5,
+    "triangles": 3,
+    "bounds_min": [
+      -351.6352,
+      -2.1465,
+      692.3482
+    ],
+    "bounds_max": [
+      -272.8707,
+      0.6235,
+      716.6398
+    ]
+  },
+  {
+    "key": "mesh_000066",
+    "mesh_index": 66,
+    "name": "1ROAD9_SUB28",
+    "material": "_Metal_Seamed_1_1",
+    "node_type": "MESH",
+    "vertices": 49,
+    "triangles": 27,
+    "bounds_min": [
+      -323.0984,
+      -2.1465,
+      710.7093
+    ],
+    "bounds_max": [
+      -278.5697,
+      0.2735,
+      750.3161
+    ]
+  },
+  {
+    "key": "mesh_000067",
+    "mesh_index": 67,
+    "name": "1ROAD9_SUB27",
+    "material": "_Metal_Embossed_",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      -315.4034,
+      -2.0488,
+      706.3738
+    ],
+    "bounds_max": [
+      -315.0601,
+      -1.8688,
+      706.4822
+    ]
+  },
+  {
+    "key": "mesh_000068",
+    "mesh_index": 68,
+    "name": "1ROAD9_SUB26",
+    "material": "Small_Aggregate",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      -315.4759,
+      -2.0488,
+      706.3738
+    ],
+    "bounds_max": [
+      -315.0601,
+      -2.0488,
+      706.7119
+    ]
+  },
+  {
+    "key": "mesh_000069",
+    "mesh_index": 69,
+    "name": "1ROAD9_SUB25",
+    "material": "_Metal_Seamed_3",
+    "node_type": "MESH",
+    "vertices": 128,
+    "triangles": 116,
+    "bounds_min": [
+      -315.4832,
+      -2.0488,
+      706.086
+    ],
+    "bounds_max": [
+      -277.0216,
+      2.0815,
+      717.3519
+    ]
+  },
+  {
+    "key": "mesh_000070",
+    "mesh_index": 70,
+    "name": "1ROAD9_SUB24",
+    "material": "Metal_Embossed4",
+    "node_type": "MESH",
+    "vertices": 60,
+    "triangles": 48,
+    "bounds_min": [
+      -315.54,
+      -2.1465,
+      705.9515
+    ],
+    "bounds_max": [
+      -314.8875,
+      -1.7365,
+      706.7492
+    ]
+  },
+  {
+    "key": "mesh_000071",
+    "mesh_index": 71,
+    "name": "1ROAD9_SUB23",
+    "material": "toolbox2",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      -316.5036,
+      -1.5165,
+      705.7599
+    ],
+    "bounds_max": [
+      -316.208,
+      -1.4165,
+      705.8533
+    ]
+  },
+  {
+    "key": "mesh_000072",
+    "mesh_index": 72,
+    "name": "1ROAD9_SUB22",
+    "material": "Metal_Seamed13",
+    "node_type": "MESH",
+    "vertices": 12,
+    "triangles": 6,
+    "bounds_min": [
+      -316.5036,
+      -1.5165,
+      705.5978
+    ],
+    "bounds_max": [
+      -316.1568,
+      -1.4165,
+      705.8533
+    ]
+  },
+  {
+    "key": "mesh_000073",
+    "mesh_index": 73,
+    "name": "1ROAD9_SUB21",
+    "material": "Wood_Lumber_ButtJoined2",
+    "node_type": "MESH",
+    "vertices": 258,
+    "triangles": 170,
+    "bounds_min": [
+      -318.3727,
+      -2.1465,
+      705.0402
+    ],
+    "bounds_max": [
+      -316.1035,
+      -1.5165,
+      706.2096
+    ]
+  },
+  {
+    "key": "mesh_000074",
+    "mesh_index": 74,
+    "name": "1ROAD9_SUB20",
+    "material": "Blacktop_Old_5",
+    "node_type": "MESH",
+    "vertices": 13,
+    "triangles": 13,
+    "bounds_min": [
+      -320.0159,
+      -2.1465,
+      705.529
+    ],
+    "bounds_max": [
+      -315.095,
+      -2.1465,
+      711.7841
+    ]
+  },
+  {
+    "key": "mesh_000075",
+    "mesh_index": 75,
+    "name": "1ROAD9_SUB19",
+    "material": "garageinside_1",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      -317.9259,
+      -1.1618,
+      705.1534
+    ],
+    "bounds_max": [
+      -316.5242,
+      -0.2918,
+      705.5961
+    ]
+  },
+  {
+    "key": "mesh_000076",
+    "mesh_index": 76,
+    "name": "1ROAD9_SUB18",
+    "material": "garageinside",
+    "node_type": "MESH",
+    "vertices": 53,
+    "triangles": 39,
+    "bounds_min": [
+      -320.02,
+      -2.1465,
+      705.0389
+    ],
+    "bounds_max": [
+      -314.7015,
+      0.4935,
+      711.7841
+    ]
+  },
+  {
+    "key": "mesh_000077",
+    "mesh_index": 77,
+    "name": "1ROAD9_SUB17",
+    "material": "_Cinder_Block__1",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      -318.3844,
+      -2.1465,
+      707.1702
+    ],
+    "bounds_max": [
+      -316.6038,
+      -2.1465,
+      710.5227
+    ]
+  },
+  {
+    "key": "mesh_000078",
+    "mesh_index": 78,
+    "name": "1ROAD9_SUB16",
+    "material": "Blacktop_Old_01",
+    "node_type": "MESH",
+    "vertices": 6,
+    "triangles": 4,
+    "bounds_min": [
+      -320.02,
+      0.2799,
+      705.0389
+    ],
+    "bounds_max": [
+      -314.7055,
+      0.2863,
+      711.8416
+    ]
+  },
+  {
+    "key": "mesh_000079",
+    "mesh_index": 79,
+    "name": "1ROAD9_SUB15",
+    "material": "GarageDoors_4",
+    "node_type": "MESH",
+    "vertices": 31,
+    "triangles": 17,
+    "bounds_min": [
+      -371.6151,
+      -2.1465,
+      707.1086
+    ],
+    "bounds_max": [
+      -328.1711,
+      0.2649,
+      737.4645
+    ]
+  },
+  {
+    "key": "mesh_000080",
+    "mesh_index": 80,
+    "name": "1ROAD9_SUB14",
+    "material": "Garage_door1_1",
+    "node_type": "MESH",
+    "vertices": 24,
+    "triangles": 12,
+    "bounds_min": [
+      -352.7879,
+      -2.1465,
+      705.7998
+    ],
+    "bounds_max": [
+      -277.2731,
+      0.2577,
+      741.832
+    ]
+  },
+  {
+    "key": "mesh_000081",
+    "mesh_index": 81,
+    "name": "1ROAD9_SUB13",
+    "material": "GarageDoors_2",
+    "node_type": "MESH",
+    "vertices": 8,
+    "triangles": 4,
+    "bounds_min": [
+      -339.2148,
+      -2.1465,
+      704.6166
+    ],
+    "bounds_max": [
+      -293.5915,
+      0.2613,
+      719.0248
+    ]
+  },
+  {
+    "key": "mesh_000082",
+    "mesh_index": 82,
+    "name": "1ROAD9_SUB12",
+    "material": "GarageDoors1",
+    "node_type": "MESH",
+    "vertices": 10,
+    "triangles": 6,
+    "bounds_min": [
+      -343.1867,
+      -2.1465,
+      703.4147
+    ],
+    "bounds_max": [
+      -339.6262,
+      0.2438,
+      704.5344
+    ]
+  },
+  {
+    "key": "mesh_000083",
+    "mesh_index": 83,
+    "name": "1ROAD9_SUB11",
+    "material": "GarageDoors_3",
+    "node_type": "MESH",
+    "vertices": 16,
+    "triangles": 8,
+    "bounds_min": [
+      -358.9098,
+      -2.1465,
+      702.1778
+    ],
+    "bounds_max": [
+      -324.5018,
+      0.2656,
+      739.679
+    ]
+  },
+  {
+    "key": "mesh_000084",
+    "mesh_index": 84,
+    "name": "1ROAD9_SUB10",
+    "material": "GarageDoors_1",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      -350.6668,
+      -2.1465,
+      700.9895
+    ],
+    "bounds_max": [
+      -347.3817,
+      0.2235,
+      702.027
+    ]
+  },
+  {
+    "key": "mesh_000085",
+    "mesh_index": 85,
+    "name": "1ROAD9_SUB9",
+    "material": "GarageDoors",
+    "node_type": "MESH",
+    "vertices": 113,
+    "triangles": 83,
+    "bounds_min": [
+      -350.6849,
+      -2.1529,
+      701.0468
+    ],
+    "bounds_max": [
+      -278.2745,
+      0.3566,
+      723.9144
+    ]
+  },
+  {
+    "key": "mesh_000086",
+    "mesh_index": 86,
+    "name": "1ROAD9_SUB8",
+    "material": "Garage_door1",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      -354.0754,
+      -2.1465,
+      699.9026
+    ],
+    "bounds_max": [
+      -351.0145,
+      0.2235,
+      700.8693
+    ]
+  },
+  {
+    "key": "mesh_000087",
+    "mesh_index": 87,
+    "name": "1ROAD9_SUB7",
+    "material": "Material35",
+    "node_type": "MESH",
+    "vertices": 238,
+    "triangles": 122,
+    "bounds_min": [
+      -354.4576,
+      -2.1465,
+      699.8553
+    ],
+    "bounds_max": [
+      -278.7115,
+      0.2656,
+      723.7697
+    ]
+  },
+  {
+    "key": "mesh_000088",
+    "mesh_index": 88,
+    "name": "1ROAD9_SUB6",
+    "material": "Material_200",
+    "node_type": "MESH",
+    "vertices": 12,
+    "triangles": 10,
+    "bounds_min": [
+      -354.7116,
+      0.6235,
+      692.1087
+    ],
+    "bounds_max": [
+      -272.6652,
+      0.6235,
+      724.9543
+    ]
+  },
+  {
+    "key": "mesh_000089",
+    "mesh_index": 89,
+    "name": "1ROAD9_SUB5",
+    "material": "Roofing_Shingles_GAF_Estates9",
+    "node_type": "MESH",
+    "vertices": 1994,
+    "triangles": 1218,
+    "bounds_min": [
+      -373.0195,
+      0.6235,
+      692.3482
+    ],
+    "bounds_max": [
+      -268.9395,
+      2.4335,
+      758.904
+    ]
+  },
+  {
+    "key": "mesh_000090",
+    "mesh_index": 90,
+    "name": "1ROAD9_SUB4",
+    "material": "Material_199",
+    "node_type": "MESH",
+    "vertices": 6,
+    "triangles": 4,
+    "bounds_min": [
+      -275.3862,
+      -2.1465,
+      724.8266
+    ],
+    "bounds_max": [
+      -268.9395,
+      0.6235,
+      725.7842
+    ]
+  },
+  {
+    "key": "mesh_000091",
+    "mesh_index": 91,
+    "name": "1ROAD9_SUB3",
+    "material": "Gargagdoors",
+    "node_type": "MESH",
+    "vertices": 309,
+    "triangles": 185,
+    "bounds_min": [
+      -362.3821,
+      -2.1465,
+      726.354
+    ],
+    "bounds_max": [
+      -287.5492,
+      0.6235,
+      741.8695
+    ]
+  },
+  {
+    "key": "mesh_000092",
+    "mesh_index": 92,
+    "name": "1ROAD9_SUB2",
+    "material": "_Cinder_Block_",
+    "node_type": "MESH",
+    "vertices": 318,
+    "triangles": 190,
+    "bounds_min": [
+      -373.2684,
+      -2.1465,
+      692.1087
+    ],
+    "bounds_max": [
+      -268.687,
+      2.0735,
+      759.1531
+    ]
+  },
+  {
+    "key": "mesh_000093",
+    "mesh_index": 93,
+    "name": "1ROAD9_SUB1",
+    "material": "Material_198",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      -362.3821,
+      -2.1465,
+      718.8851
+    ],
+    "bounds_max": [
+      -360.8293,
+      0.6235,
+      726.354
+    ]
+  },
+  {
+    "key": "mesh_000094",
+    "mesh_index": 94,
+    "name": "1ROAD9_SUB0",
+    "material": "FrontColor58",
+    "node_type": "MESH",
+    "vertices": 374,
+    "triangles": 343,
+    "bounds_min": [
+      -373.0195,
+      -2.1527,
+      692.3482
+    ],
+    "bounds_max": [
+      -268.9395,
+      0.8235,
+      758.904
+    ]
+  },
+  {
+    "key": "mesh_000132",
+    "mesh_index": 132,
+    "name": "OBJ442_SUB13",
+    "material": "Concrete_Form_4x8",
+    "node_type": "MESH",
+    "vertices": 194,
+    "triangles": 230,
+    "bounds_min": [
+      -915.773,
+      -0.4268,
+      1094.3954
+    ],
+    "bounds_max": [
+      -720.9352,
+      10.0554,
+      1284.7151
+    ]
+  },
+  {
+    "key": "mesh_000138",
+    "mesh_index": 138,
+    "name": "OBJ442_SUB6",
+    "material": "_Concrete_rough_",
+    "node_type": "MESH",
+    "vertices": 432,
+    "triangles": 264,
+    "bounds_min": [
+      -1075.6074,
+      -0.4268,
+      809.9229
+    ],
+    "bounds_max": [
+      -562.3496,
+      18.1432,
+      1399.0638
+    ]
+  },
+  {
+    "key": "mesh_000168",
+    "mesh_index": 168,
+    "name": "OBJ435_SUB15",
+    "material": "sovietconcrete",
+    "node_type": "MESH",
+    "vertices": 94,
+    "triangles": 79,
+    "bounds_min": [
+      -36.2136,
+      -1.665,
+      965.9467
+    ],
+    "bounds_max": [
+      -35.4821,
+      2.275,
+      1001.0243
+    ]
+  },
+  {
+    "key": "mesh_000184",
+    "mesh_index": 184,
+    "name": "OBJ433",
+    "material": "Asphalt_Painted_White5",
+    "node_type": "MESH",
+    "vertices": 128,
+    "triangles": 120,
+    "bounds_min": [
+      -488.4454,
+      -1.1689,
+      1419.9275
+    ],
+    "bounds_max": [
+      -160.6252,
+      -1.1118,
+      1459.1893
+    ]
+  },
+  {
+    "key": "mesh_000185",
+    "mesh_index": 185,
+    "name": "OBJ434",
+    "material": "Asphalt_Painted_White5",
+    "node_type": "MESH",
+    "vertices": 256,
+    "triangles": 240,
+    "bounds_min": [
+      947.1804,
+      -0.5808,
+      1342.8878
+    ],
+    "bounds_max": [
+      973.703,
+      -0.5319,
+      1394.6302
+    ]
+  },
+  {
+    "key": "mesh_000187",
+    "mesh_index": 187,
+    "name": "OBJ432_SUB5",
+    "material": "Polished_Concrete_Old2",
+    "node_type": "MESH",
+    "vertices": 108,
+    "triangles": 122,
+    "bounds_min": [
+      -834.3232,
+      0.0391,
+      2265.729
+    ],
+    "bounds_max": [
+      -650.7499,
+      15.2989,
+      2320.7471
+    ]
+  },
+  {
+    "key": "mesh_000193",
+    "mesh_index": 193,
+    "name": "OBJ431_SUB9",
+    "material": "Polished_Concrete_Old",
+    "node_type": "MESH",
+    "vertices": 299,
+    "triangles": 195,
+    "bounds_min": [
+      -1293.3671,
+      -0.2627,
+      1933.3658
+    ],
+    "bounds_max": [
+      79.7383,
+      25.2295,
+      2275.2354
+    ]
+  },
+  {
+    "key": "mesh_000194",
+    "mesh_index": 194,
+    "name": "OBJ431_SUB8",
+    "material": "_Polished_Concrete_Old_2",
+    "node_type": "MESH",
+    "vertices": 312,
+    "triangles": 156,
+    "bounds_min": [
+      -1294.5851,
+      2.6112,
+      1933.3123
+    ],
+    "bounds_max": [
+      79.7571,
+      23.6719,
+      2275.2539
+    ]
+  },
+  {
+    "key": "mesh_000195",
+    "mesh_index": 195,
+    "name": "OBJ431_SUB7",
+    "material": "_Polished_Concrete_Old_1",
+    "node_type": "MESH",
+    "vertices": 4901,
+    "triangles": 3393,
+    "bounds_min": [
+      -1296.9445,
+      4.2092,
+      1933.0878
+    ],
+    "bounds_max": [
+      81.0291,
+      25.3695,
+      2275.457
+    ]
+  },
+  {
+    "key": "mesh_000198",
+    "mesh_index": 198,
+    "name": "OBJ431_SUB4",
+    "material": "_Polished_Concrete_Old_3",
+    "node_type": "MESH",
+    "vertices": 1326,
+    "triangles": 1300,
+    "bounds_min": [
+      -1296.7043,
+      0.4661,
+      1933.2909
+    ],
+    "bounds_max": [
+      80.8659,
+      25.2295,
+      2275.2539
+    ]
+  },
+  {
+    "key": "mesh_000212",
+    "mesh_index": 212,
+    "name": "OBJ430_SUB14",
+    "material": "Polished_Concrete_New3",
+    "node_type": "MESH",
+    "vertices": 630,
+    "triangles": 376,
+    "bounds_min": [
+      -386.7984,
+      -1.6934,
+      901.677
+    ],
+    "bounds_max": [
+      -143.1165,
+      2.8341,
+      1004.8036
+    ]
+  },
+  {
+    "key": "mesh_000278",
+    "mesh_index": 278,
+    "name": "OBJ396",
+    "material": "Asphalt_Painted_White4",
+    "node_type": "MESH",
+    "vertices": 192,
+    "triangles": 180,
+    "bounds_min": [
+      -198.0048,
+      -1.8596,
+      820.7331
+    ],
+    "bounds_max": [
+      170.5567,
+      -1.1611,
+      1550.2831
+    ]
+  },
+  {
+    "key": "mesh_000279",
+    "mesh_index": 279,
+    "name": "OBJ397",
+    "material": "Asphalt_Painted_White4",
+    "node_type": "MESH",
+    "vertices": 128,
+    "triangles": 120,
+    "bounds_min": [
+      -225.9103,
+      -1.2686,
+      1439.7032
+    ],
+    "bounds_max": [
+      -220.2229,
+      -1.2246,
+      1456.3473
+    ]
+  },
+  {
+    "key": "mesh_000280",
+    "mesh_index": 280,
+    "name": "OBJ720",
+    "material": "Asphalt_Painted_White3",
+    "node_type": "MESH",
+    "vertices": 108,
+    "triangles": 100,
+    "bounds_min": [
+      -330.7684,
+      -1.8806,
+      640.8278
+    ],
+    "bounds_max": [
+      175.0588,
+      -1.7918,
+      823.8727
+    ]
+  },
+  {
+    "key": "mesh_000281",
+    "mesh_index": 281,
+    "name": "OBJ719",
+    "material": "Asphalt_Painted_White3",
+    "node_type": "MESH",
+    "vertices": 108,
+    "triangles": 100,
+    "bounds_min": [
+      1170.7184,
+      -1.0317,
+      -1140.5112
+    ],
+    "bounds_max": [
+      1172.7159,
+      -1.0278,
+      -1114.4288
+    ]
+  },
+  {
+    "key": "mesh_000282",
+    "mesh_index": 282,
+    "name": "OBJ395",
+    "material": "Asphalt_Painted_White3",
+    "node_type": "MESH",
+    "vertices": 216,
+    "triangles": 200,
+    "bounds_min": [
+      942.6499,
+      -0.5996,
+      1341.4435
+    ],
+    "bounds_max": [
+      971.033,
+      -0.5527,
+      1392.908
+    ]
+  },
+  {
+    "key": "mesh_000283",
+    "mesh_index": 283,
+    "name": "OBJ718",
+    "material": "Asphalt_Painted_White2",
+    "node_type": "MESH",
+    "vertices": 32,
+    "triangles": 24,
+    "bounds_min": [
+      1173.5006,
+      -1.0388,
+      -1140.8346
+    ],
+    "bounds_max": [
+      1174.9205,
+      -1.0349,
+      -1114.4951
+    ]
+  },
+  {
+    "key": "mesh_000284",
+    "mesh_index": 284,
+    "name": "OBJ394",
+    "material": "Asphalt_Painted_White2",
+    "node_type": "MESH",
+    "vertices": 336,
+    "triangles": 252,
+    "bounds_min": [
+      -460.6801,
+      -1.2861,
+      1421.8337
+    ],
+    "bounds_max": [
+      -171.6731,
+      -1.0581,
+      1506.9044
+    ]
+  },
+  {
+    "key": "mesh_000285",
+    "mesh_index": 285,
+    "name": "OBJ393",
+    "material": "Asphalt_Painted_White2",
+    "node_type": "MESH",
+    "vertices": 176,
+    "triangles": 132,
+    "bounds_min": [
+      -359.6832,
+      -1.9247,
+      612.9123
+    ],
+    "bounds_max": [
+      967.0892,
+      -0.5479,
+      1569.1027
+    ]
+  },
+  {
+    "key": "mesh_000286",
+    "mesh_index": 286,
+    "name": "OBJ392",
+    "material": "Asphalt_Painted_White",
+    "node_type": "MESH",
+    "vertices": 54,
+    "triangles": 50,
+    "bounds_min": [
+      -413.929,
+      -1.2495,
+      1445.1351
+    ],
+    "bounds_max": [
+      -408.5776,
+      -1.2495,
+      1446.5452
+    ]
+  },
+  {
+    "key": "mesh_000287",
+    "mesh_index": 287,
+    "name": "OBJ391",
+    "material": "Asphalt_Painted_White",
+    "node_type": "MESH",
+    "vertices": 216,
+    "triangles": 200,
+    "bounds_min": [
+      -357.3469,
+      -1.9469,
+      610.4422
+    ],
+    "bounds_max": [
+      205.2498,
+      -1.5337,
+      868.0478
+    ]
+  },
+  {
+    "key": "mesh_000312",
+    "mesh_index": 312,
+    "name": "OBJ388_SUB0",
+    "material": "concrete3",
+    "node_type": "MESH",
+    "vertices": 40,
+    "triangles": 24,
+    "bounds_min": [
+      -270.2365,
+      -1.8076,
+      689.8194
+    ],
+    "bounds_max": [
+      -268.1335,
+      -1.4376,
+      692.817
+    ]
+  },
+  {
+    "key": "mesh_000333",
+    "mesh_index": 333,
+    "name": "OBJ387_SUB1",
+    "material": "concrete2",
+    "node_type": "MESH",
+    "vertices": 304,
+    "triangles": 208,
+    "bounds_min": [
+      -267.7612,
+      -1.7344,
+      700.4642
+    ],
+    "bounds_max": [
+      -257.8374,
+      -1.5445,
+      713.2548
+    ]
+  },
+  {
+    "key": "mesh_000453",
+    "mesh_index": 453,
+    "name": "OBJ381_SUB19",
+    "material": "_Polished_Concrete_New__3",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 4,
+    "bounds_min": [
+      -377.4327,
+      -0.3725,
+      1498.3317
+    ],
+    "bounds_max": [
+      -376.9701,
+      2.2375,
+      1509.3319
+    ]
+  },
+  {
+    "key": "mesh_000454",
+    "mesh_index": 454,
+    "name": "OBJ381_SUB18",
+    "material": "_Polished_Concrete_New__2",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 4,
+    "bounds_min": [
+      -377.6404,
+      -0.7812,
+      1509.6841
+    ],
+    "bounds_max": [
+      -377.4476,
+      1.4588,
+      1514.27
+    ]
+  },
+  {
+    "key": "mesh_000457",
+    "mesh_index": 457,
+    "name": "OBJ381_SUB15",
+    "material": "_Polished_Concrete_New_",
+    "node_type": "MESH",
+    "vertices": 36,
+    "triangles": 40,
+    "bounds_min": [
+      -434.7139,
+      -0.7812,
+      1483.2791
+    ],
+    "bounds_max": [
+      -413.6321,
+      2.1288,
+      1515.2147
+    ]
+  },
+  {
+    "key": "mesh_000459",
+    "mesh_index": 459,
+    "name": "OBJ381_SUB13",
+    "material": "_Polished_Concrete_New__1",
+    "node_type": "MESH",
+    "vertices": 77,
+    "triangles": 110,
+    "bounds_min": [
+      -377.7837,
+      -0.7812,
+      1490.4421
+    ],
+    "bounds_max": [
+      -313.1744,
+      3.1188,
+      1517.7142
+    ]
+  },
+  {
+    "key": "mesh_000465",
+    "mesh_index": 465,
+    "name": "OBJ381_SUB6",
+    "material": "Polished_Concrete_New2",
+    "node_type": "MESH",
+    "vertices": 77,
+    "triangles": 82,
+    "bounds_min": [
+      -441.2209,
+      -0.7812,
+      1499.4818
+    ],
+    "bounds_max": [
+      -244.7392,
+      3.7727,
+      1701.9673
+    ]
+  },
+  {
+    "key": "mesh_000990",
+    "mesh_index": 990,
+    "name": "1ROAD3_SUB80",
+    "material": "ge_roof_img3",
+    "node_type": "MESH",
+    "vertices": 11,
+    "triangles": 10,
+    "bounds_min": [
+      735.7209,
+      -0.9578,
+      1183.8148
+    ],
+    "bounds_max": [
+      758.5848,
+      -0.7474,
+      1197.1886
+    ]
+  },
+  {
+    "key": "mesh_000991",
+    "mesh_index": 991,
+    "name": "1ROAD3_SUB79",
+    "material": "FOREST38",
+    "node_type": "MESH",
+    "vertices": 32,
+    "triangles": 38,
+    "bounds_min": [
+      747.9102,
+      -2.8894,
+      1185.5774
+    ],
+    "bounds_max": [
+      748.537,
+      0.2031,
+      1188.3073
+    ]
+  },
+  {
+    "key": "mesh_000992",
+    "mesh_index": 992,
+    "name": "1ROAD3_SUB75",
+    "material": "Sumele_Dress5",
+    "node_type": "MESH",
+    "vertices": 13,
+    "triangles": 22,
+    "bounds_min": [
+      758.3588,
+      -1.671,
+      1186.0065
+    ],
+    "bounds_max": [
+      758.4258,
+      -1.5987,
+      1186.1527
+    ]
+  },
+  {
+    "key": "mesh_000993",
+    "mesh_index": 993,
+    "name": "1ROAD3_SUB74",
+    "material": "Sumele_Jewelry4",
+    "node_type": "MESH",
+    "vertices": 103,
+    "triangles": 190,
+    "bounds_min": [
+      758.4604,
+      -1.7363,
+      1185.722
+    ],
+    "bounds_max": [
+      758.5562,
+      -1.2326,
+      1185.931
+    ]
+  },
+  {
+    "key": "mesh_000994",
+    "mesh_index": 994,
+    "name": "1ROAD3_SUB72",
+    "material": "Sumele_Skin",
+    "node_type": "MESH",
+    "vertices": 412,
+    "triangles": 782,
+    "bounds_min": [
+      758.3996,
+      -2.6756,
+      1185.635
+    ],
+    "bounds_max": [
+      758.5961,
+      -1.0804,
+      1186.0638
+    ]
+  },
+  {
+    "key": "mesh_000995",
+    "mesh_index": 995,
+    "name": "1ROAD3_SUB71",
+    "material": "Sumele_Dress2",
+    "node_type": "MESH",
+    "vertices": 5695,
+    "triangles": 13436,
+    "bounds_min": [
+      758.3604,
+      -2.2372,
+      1185.6128
+    ],
+    "bounds_max": [
+      758.6063,
+      -1.2846,
+      1186.1494
+    ]
+  },
+  {
+    "key": "mesh_000996",
+    "mesh_index": 996,
+    "name": "1ROAD3_SUB70",
+    "material": "Sumele_Dress4",
+    "node_type": "MESH",
+    "vertices": 5531,
+    "triangles": 8752,
+    "bounds_min": [
+      758.3588,
+      -2.2372,
+      1185.6169
+    ],
+    "bounds_max": [
+      758.6043,
+      -1.2936,
+      1186.1527
+    ]
+  },
+  {
+    "key": "mesh_000997",
+    "mesh_index": 997,
+    "name": "1ROAD3_SUB69",
+    "material": "Sumele_Hair4",
+    "node_type": "MESH",
+    "vertices": 276,
+    "triangles": 530,
+    "bounds_min": [
+      758.4442,
+      -2.7151,
+      1185.6848
+    ],
+    "bounds_max": [
+      758.5732,
+      -1.0654,
+      1185.9664
+    ]
+  },
+  {
+    "key": "mesh_000998",
+    "mesh_index": 998,
+    "name": "1ROAD3_SUB68",
+    "material": "FOREST7",
+    "node_type": "MESH",
+    "vertices": 11,
+    "triangles": 18,
+    "bounds_min": [
+      749.8336,
+      6.254,
+      1183.0865
+    ],
+    "bounds_max": [
+      763.865,
+      6.254,
+      1189.4482
+    ]
+  },
+  {
+    "key": "mesh_000999",
+    "mesh_index": 999,
+    "name": "1ROAD3_SUB67",
+    "material": "FOREST19",
+    "node_type": "MESH",
+    "vertices": 21,
+    "triangles": 38,
+    "bounds_min": [
+      754.1212,
+      -1.5736,
+      1181.9413
+    ],
+    "bounds_max": [
+      759.6492,
+      -1.5736,
+      1187.011
+    ]
+  },
+  {
+    "key": "mesh_001000",
+    "mesh_index": 1000,
+    "name": "1ROAD3_SUB66",
+    "material": "FOREST12",
+    "node_type": "MESH",
+    "vertices": 9,
+    "triangles": 14,
+    "bounds_min": [
+      754.0283,
+      -1.5736,
+      1187.7158
+    ],
+    "bounds_max": [
+      759.446,
+      2.8801,
+      1187.9005
+    ]
+  },
+  {
+    "key": "mesh_001001",
+    "mesh_index": 1001,
+    "name": "1ROAD3_SUB65",
+    "material": "FOREST33",
+    "node_type": "MESH",
+    "vertices": 41,
+    "triangles": 42,
+    "bounds_min": [
+      749.8336,
+      5.826,
+      1183.0865
+    ],
+    "bounds_max": [
+      763.865,
+      6.254,
+      1190.7366
+    ]
+  },
+  {
+    "key": "mesh_001002",
+    "mesh_index": 1002,
+    "name": "1ROAD3_SUB64",
+    "material": "FOREST27",
+    "node_type": "MESH",
+    "vertices": 5,
+    "triangles": 6,
+    "bounds_min": [
+      752.3885,
+      4.1714,
+      1194.4956
+    ],
+    "bounds_max": [
+      762.7098,
+      6.0266,
+      1194.8475
+    ]
+  },
+  {
+    "key": "mesh_001003",
+    "mesh_index": 1003,
+    "name": "1ROAD3_SUB63",
+    "material": "FOREST18",
+    "node_type": "MESH",
+    "vertices": 12,
+    "triangles": 20,
+    "bounds_min": [
+      747.7632,
+      -0.3864,
+      1194.3379
+    ],
+    "bounds_max": [
+      752.3885,
+      6.0266,
+      1194.4956
+    ]
+  },
+  {
+    "key": "mesh_001004",
+    "mesh_index": 1004,
+    "name": "1ROAD3_SUB62",
+    "material": "FF05",
+    "node_type": "MESH",
+    "vertices": 5,
+    "triangles": 6,
+    "bounds_min": [
+      766.4308,
+      -0.3175,
+      1188.1478
+    ],
+    "bounds_max": [
+      766.6992,
+      2.8801,
+      1196.0204
+    ]
+  },
+  {
+    "key": "mesh_001005",
+    "mesh_index": 1005,
+    "name": "1ROAD3_SUB61",
+    "material": "FOREST14",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 4,
+    "bounds_min": [
+      759.584,
+      2.8801,
+      1183.8516
+    ],
+    "bounds_max": [
+      763.0807,
+      5.826,
+      1183.9708
+    ]
+  },
+  {
+    "key": "mesh_001006",
+    "mesh_index": 1006,
+    "name": "1ROAD3_SUB60",
+    "material": "FF11",
+    "node_type": "MESH",
+    "vertices": 24,
+    "triangles": 44,
+    "bounds_min": [
+      750.5744,
+      -1.5008,
+      1184.8595
+    ],
+    "bounds_max": [
+      754.1216,
+      2.8801,
+      1184.9805
+    ]
+  },
+  {
+    "key": "mesh_001007",
+    "mesh_index": 1007,
+    "name": "1ROAD3_SUB59",
+    "material": "FF03",
+    "node_type": "MESH",
+    "vertices": 18,
+    "triangles": 24,
+    "bounds_min": [
+      735.7309,
+      -2.8894,
+      1187.8802
+    ],
+    "bounds_max": [
+      762.7098,
+      4.1714,
+      1196.0065
+    ]
+  },
+  {
+    "key": "mesh_001008",
+    "mesh_index": 1008,
+    "name": "1ROAD3_SUB58",
+    "material": "FOREST03",
+    "node_type": "MESH",
+    "vertices": 45,
+    "triangles": 66,
+    "bounds_min": [
+      748.2891,
+      -2.8894,
+      1188.1337
+    ],
+    "bounds_max": [
+      750.9888,
+      7.7256,
+      1195.4017
+    ]
+  },
+  {
+    "key": "mesh_001009",
+    "mesh_index": 1009,
+    "name": "1ROAD3_SUB57",
+    "material": "FF01",
+    "node_type": "MESH",
+    "vertices": 24,
+    "triangles": 28,
+    "bounds_min": [
+      748.4811,
+      3.1051,
+      1188.1337
+    ],
+    "bounds_max": [
+      750.9888,
+      7.7256,
+      1189.8551
+    ]
+  },
+  {
+    "key": "mesh_001010",
+    "mesh_index": 1010,
+    "name": "1ROAD3_SUB56",
+    "material": "FOREST13",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 4,
+    "bounds_min": [
+      759.4579,
+      2.8801,
+      1183.8516
+    ],
+    "bounds_max": [
+      759.584,
+      5.826,
+      1187.5514
+    ]
+  },
+  {
+    "key": "mesh_001011",
+    "mesh_index": 1011,
+    "name": "1ROAD3_SUB55",
+    "material": "FOREST6",
+    "node_type": "MESH",
+    "vertices": 8,
+    "triangles": 12,
+    "bounds_min": [
+      748.6913,
+      2.8801,
+      1183.6072
+    ],
+    "bounds_max": [
+      754.4615,
+      5.826,
+      1183.804
+    ]
+  },
+  {
+    "key": "mesh_001012",
+    "mesh_index": 1012,
+    "name": "1ROAD3_SUB54",
+    "material": "FOREST15",
+    "node_type": "MESH",
+    "vertices": 14,
+    "triangles": 20,
+    "bounds_min": [
+      759.446,
+      -0.343,
+      1187.9005
+    ],
+    "bounds_max": [
+      766.6992,
+      2.8801,
+      1188.1478
+    ]
+  },
+  {
+    "key": "mesh_001013",
+    "mesh_index": 1013,
+    "name": "1ROAD3_SUB52",
+    "material": "FOREST09",
+    "node_type": "MESH",
+    "vertices": 9,
+    "triangles": 14,
+    "bounds_min": [
+      754.0283,
+      -1.5736,
+      1183.8762
+    ],
+    "bounds_max": [
+      754.1592,
+      2.8801,
+      1187.7158
+    ]
+  },
+  {
+    "key": "mesh_001014",
+    "mesh_index": 1014,
+    "name": "1ROAD3_SUB51",
+    "material": "FOREST10",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 4,
+    "bounds_min": [
+      754.3397,
+      2.8801,
+      1183.804
+    ],
+    "bounds_max": [
+      754.4615,
+      5.826,
+      1187.377
+    ]
+  },
+  {
+    "key": "mesh_001015",
+    "mesh_index": 1015,
+    "name": "1ROAD3_SUB50",
+    "material": "FOREST5",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 4,
+    "bounds_min": [
+      754.3397,
+      2.8801,
+      1187.377
+    ],
+    "bounds_max": [
+      759.4579,
+      5.826,
+      1187.5514
+    ]
+  },
+  {
+    "key": "mesh_001016",
+    "mesh_index": 1016,
+    "name": "1ROAD3_SUB49",
+    "material": "FOREST01",
+    "node_type": "MESH",
+    "vertices": 14,
+    "triangles": 16,
+    "bounds_min": [
+      747.7632,
+      -0.3864,
+      1189.3102
+    ],
+    "bounds_max": [
+      748.4962,
+      7.377,
+      1194.3571
+    ]
+  },
+  {
+    "key": "mesh_001017",
+    "mesh_index": 1017,
+    "name": "1ROAD3_SUB48",
+    "material": "FOREST02",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 4,
+    "bounds_min": [
+      750.4605,
+      3.6894,
+      1183.6729
+    ],
+    "bounds_max": [
+      750.6149,
+      5.826,
+      1188.1993
+    ]
+  },
+  {
+    "key": "mesh_001018",
+    "mesh_index": 1018,
+    "name": "1ROAD3_SUB47",
+    "material": "FF06",
+    "node_type": "MESH",
+    "vertices": 49,
+    "triangles": 80,
+    "bounds_min": [
+      748.2891,
+      -1.7591,
+      1188.1478
+    ],
+    "bounds_max": [
+      766.6992,
+      4.1714,
+      1196.0204
+    ]
+  },
+  {
+    "key": "mesh_001019",
+    "mesh_index": 1019,
+    "name": "1ROAD3_SUB45",
+    "material": "FOREST32",
+    "node_type": "MESH",
+    "vertices": 80,
+    "triangles": 80,
+    "bounds_min": [
+      750.6832,
+      -0.1582,
+      1183.6956
+    ],
+    "bounds_max": [
+      762.9722,
+      2.538,
+      1184.0359
+    ]
+  },
+  {
+    "key": "mesh_001020",
+    "mesh_index": 1020,
+    "name": "1ROAD3_SUB44",
+    "material": "ge_roof_img2",
+    "node_type": "MESH",
+    "vertices": 11,
+    "triangles": 18,
+    "bounds_min": [
+      749.8336,
+      6.1774,
+      1183.0865
+    ],
+    "bounds_max": [
+      763.865,
+      6.1774,
+      1189.4482
+    ]
+  },
+  {
+    "key": "mesh_001021",
+    "mesh_index": 1021,
+    "name": "1ROAD3_SUB43",
+    "material": "FOREST29",
+    "node_type": "MESH",
+    "vertices": 48,
+    "triangles": 64,
+    "bounds_min": [
+      746.8087,
+      2.6703,
+      1188.1357
+    ],
+    "bounds_max": [
+      763.4548,
+      7.6131,
+      1196.4985
+    ]
+  },
+  {
+    "key": "mesh_001022",
+    "mesh_index": 1022,
+    "name": "1ROAD3_SUB42",
+    "material": "FOREST42",
+    "node_type": "MESH",
+    "vertices": 101,
+    "triangles": 110,
+    "bounds_min": [
+      746.8116,
+      2.8041,
+      1187.4105
+    ],
+    "bounds_max": [
+      767.492,
+      7.6639,
+      1196.6559
+    ]
+  },
+  {
+    "key": "mesh_001023",
+    "mesh_index": 1023,
+    "name": "1ROAD3_SUB41",
+    "material": "FOREST39",
+    "node_type": "MESH",
+    "vertices": 318,
+    "triangles": 368,
+    "bounds_min": [
+      735.7209,
+      -1.9868,
+      1181.5221
+    ],
+    "bounds_max": [
+      766.9024,
+      5.916,
+      1197.1681
+    ]
+  },
+  {
+    "key": "mesh_001024",
+    "mesh_index": 1024,
+    "name": "1ROAD3_SUB40",
+    "material": "ge_roof_img1",
+    "node_type": "MESH",
+    "vertices": 12,
+    "triangles": 12,
+    "bounds_min": [
+      760.6054,
+      -1.7591,
+      1195.8218
+    ],
+    "bounds_max": [
+      766.4308,
+      -0.6395,
+      1196.9651
+    ]
+  },
+  {
+    "key": "mesh_001025",
+    "mesh_index": 1025,
+    "name": "1ROAD3_SUB39",
+    "material": "FOREST30",
+    "node_type": "MESH",
+    "vertices": 6,
+    "triangles": 8,
+    "bounds_min": [
+      748.4282,
+      3.0742,
+      1183.4641
+    ],
+    "bounds_max": [
+      750.6196,
+      3.6894,
+      1188.4087
+    ]
+  },
+  {
+    "key": "mesh_001026",
+    "mesh_index": 1026,
+    "name": "1ROAD3_SUB38",
+    "material": "FOREST34",
+    "node_type": "MESH",
+    "vertices": 73,
+    "triangles": 94,
+    "bounds_min": [
+      746.8152,
+      2.8395,
+      1183.0865
+    ],
+    "bounds_max": [
+      763.865,
+      7.377,
+      1195.6555
+    ]
+  },
+  {
+    "key": "mesh_001027",
+    "mesh_index": 1027,
+    "name": "1ROAD3_SUB36",
+    "material": "FOREST35",
+    "node_type": "MESH",
+    "vertices": 52,
+    "triangles": 56,
+    "bounds_min": [
+      758.4337,
+      -1.5736,
+      1186.7557
+    ],
+    "bounds_max": [
+      758.9968,
+      -1.559,
+      1187.2871
+    ]
+  },
+  {
+    "key": "mesh_001028",
+    "mesh_index": 1028,
+    "name": "1ROAD3_SUB35",
+    "material": "FOREST06",
+    "node_type": "MESH",
+    "vertices": 21,
+    "triangles": 34,
+    "bounds_min": [
+      748.537,
+      -0.0268,
+      1188.0446
+    ],
+    "bounds_max": [
+      750.5367,
+      2.8801,
+      1188.2019
+    ]
+  },
+  {
+    "key": "mesh_001029",
+    "mesh_index": 1029,
+    "name": "1ROAD3_SUB34",
+    "material": "FOREST05",
+    "node_type": "MESH",
+    "vertices": 40,
+    "triangles": 56,
+    "bounds_min": [
+      748.7625,
+      -0.0268,
+      1184.8595
+    ],
+    "bounds_max": [
+      750.6339,
+      2.8801,
+      1188.2019
+    ]
+  },
+  {
+    "key": "mesh_001030",
+    "mesh_index": 1030,
+    "name": "1ROAD3_SUB33",
+    "material": "FOREST9",
+    "node_type": "MESH",
+    "vertices": 22,
+    "triangles": 32,
+    "bounds_min": [
+      762.6743,
+      2.805,
+      1183.9708
+    ],
+    "bounds_max": [
+      763.0807,
+      7.377,
+      1195.8922
+    ]
+  },
+  {
+    "key": "mesh_001031",
+    "mesh_index": 1031,
+    "name": "1ROAD3_SUB32",
+    "material": "FOREST31",
+    "node_type": "MESH",
+    "vertices": 143,
+    "triangles": 162,
+    "bounds_min": [
+      748.5326,
+      2.4991,
+      1182.9523
+    ],
+    "bounds_max": [
+      763.0807,
+      2.8801,
+      1188.2648
+    ]
+  },
+  {
+    "key": "mesh_001032",
+    "mesh_index": 1032,
+    "name": "1ROAD3_SUB31",
+    "material": "FOREST28a1",
+    "node_type": "MESH",
+    "vertices": 8,
+    "triangles": 8,
+    "bounds_min": [
+      755.668,
+      -1.5292,
+      1187.3811
+    ],
+    "bounds_max": [
+      757.6264,
+      -1.2098,
+      1187.4535
+    ]
+  },
+  {
+    "key": "mesh_001033",
+    "mesh_index": 1033,
+    "name": "1ROAD3_SUB30",
+    "material": "FOREST28a",
+    "node_type": "MESH",
+    "vertices": 96,
+    "triangles": 112,
+    "bounds_min": [
+      755.6415,
+      -1.5292,
+      1187.3665
+    ],
+    "bounds_max": [
+      757.641,
+      -1.1212,
+      1187.809
+    ]
+  },
+  {
+    "key": "mesh_001034",
+    "mesh_index": 1034,
+    "name": "1ROAD3_SUB29",
+    "material": "FOREST28",
+    "node_type": "MESH",
+    "vertices": 66,
+    "triangles": 68,
+    "bounds_min": [
+      746.8087,
+      2.6703,
+      1183.4641
+    ],
+    "bounds_max": [
+      767.492,
+      5.8239,
+      1196.6559
+    ]
+  },
+  {
+    "key": "mesh_001035",
+    "mesh_index": 1035,
+    "name": "1ROAD3_SUB28",
+    "material": "FOREST3",
+    "node_type": "MESH",
+    "vertices": 20,
+    "triangles": 20,
+    "bounds_min": [
+      749.9981,
+      -0.0268,
+      1186.4589
+    ],
+    "bounds_max": [
+      750.5955,
+      0.0037,
+      1187.468
+    ]
+  },
+  {
+    "key": "mesh_001036",
+    "mesh_index": 1036,
+    "name": "1ROAD3_SUB27",
+    "material": "METAL_TABLE",
+    "node_type": "MESH",
+    "vertices": 50,
+    "triangles": 96,
+    "bounds_min": [
+      765.7162,
+      -0.0001,
+      1185.1068
+    ],
+    "bounds_max": [
+      766.2176,
+      0.0126,
+      1185.608
+    ]
+  },
+  {
+    "key": "mesh_001037",
+    "mesh_index": 1037,
+    "name": "1ROAD3_SUB26",
+    "material": "METAL_TABLE1",
+    "node_type": "MESH",
+    "vertices": 30,
+    "triangles": 56,
+    "bounds_min": [
+      765.7913,
+      -0.343,
+      1185.1819
+    ],
+    "bounds_max": [
+      766.1426,
+      -0.3303,
+      1185.5331
+    ]
+  },
+  {
+    "key": "mesh_001038",
+    "mesh_index": 1038,
+    "name": "1ROAD3_SUB25",
+    "material": "metal_table01",
+    "node_type": "MESH",
+    "vertices": 19,
+    "triangles": 24,
+    "bounds_min": [
+      765.9496,
+      -0.3303,
+      1185.3422
+    ],
+    "bounds_max": [
+      765.9842,
+      -0.0001,
+      1185.3727
+    ]
+  },
+  {
+    "key": "mesh_001039",
+    "mesh_index": 1039,
+    "name": "1ROAD3_SUB24",
+    "material": "grass2",
+    "node_type": "MESH",
+    "vertices": 54,
+    "triangles": 68,
+    "bounds_min": [
+      736.0147,
+      -1.1167,
+      1177.9918
+    ],
+    "bounds_max": [
+      770.3992,
+      -0.2564,
+      1197.5717
+    ]
+  },
+  {
+    "key": "mesh_001040",
+    "mesh_index": 1040,
+    "name": "1ROAD3_SUB23",
+    "material": "ge_roof_img",
+    "node_type": "MESH",
+    "vertices": 40,
+    "triangles": 68,
+    "bounds_min": [
+      736.0147,
+      -1.1675,
+      1177.9918
+    ],
+    "bounds_max": [
+      770.3992,
+      -0.3072,
+      1197.5717
+    ]
+  },
+  {
+    "key": "mesh_001041",
+    "mesh_index": 1041,
+    "name": "1ROAD3_SUB22",
+    "material": "FOREST37",
+    "node_type": "MESH",
+    "vertices": 327,
+    "triangles": 418,
+    "bounds_min": [
+      735.7209,
+      -2.8894,
+      1181.5221
+    ],
+    "bounds_max": [
+      766.9024,
+      0.024,
+      1197.1681
+    ]
+  },
+  {
+    "key": "mesh_001042",
+    "mesh_index": 1042,
+    "name": "1ROAD3_SUB21",
+    "material": "chair2",
+    "node_type": "MESH",
+    "vertices": 16,
+    "triangles": 16,
+    "bounds_min": [
+      760.6735,
+      0.264,
+      1184.4055
+    ],
+    "bounds_max": [
+      761.8757,
+      0.2731,
+      1185.9895
+    ]
+  },
+  {
+    "key": "mesh_001043",
+    "mesh_index": 1043,
+    "name": "1ROAD3_SUB20",
+    "material": "YELLOWCHAIR01_5",
+    "node_type": "MESH",
+    "vertices": 16,
+    "triangles": 16,
+    "bounds_min": [
+      760.7222,
+      0.2417,
+      1184.3868
+    ],
+    "bounds_max": [
+      761.8449,
+      0.2731,
+      1186.0082
+    ]
+  },
+  {
+    "key": "mesh_001044",
+    "mesh_index": 1044,
+    "name": "1ROAD3_SUB17",
+    "material": "YELLOWCHAIR01_4",
+    "node_type": "MESH",
+    "vertices": 248,
+    "triangles": 432,
+    "bounds_min": [
+      760.6703,
+      -0.1582,
+      1184.1781
+    ],
+    "bounds_max": [
+      761.8789,
+      0.7596,
+      1186.2168
+    ]
+  },
+  {
+    "key": "mesh_001045",
+    "mesh_index": 1045,
+    "name": "1ROAD3_SUB16",
+    "material": "YELLOWCHAIR01_3",
+    "node_type": "MESH",
+    "vertices": 248,
+    "triangles": 432,
+    "bounds_min": [
+      760.6814,
+      -0.1582,
+      1184.1779
+    ],
+    "bounds_max": [
+      761.8678,
+      0.7596,
+      1186.2172
+    ]
+  },
+  {
+    "key": "mesh_001046",
+    "mesh_index": 1046,
+    "name": "1ROAD3_SUB13",
+    "material": "YELLOWCHAIR01",
+    "node_type": "MESH",
+    "vertices": 32,
+    "triangles": 32,
+    "bounds_min": [
+      760.663,
+      0.4374,
+      1184.431
+    ],
+    "bounds_max": [
+      761.8862,
+      0.4468,
+      1185.964
+    ]
+  },
+  {
+    "key": "mesh_001047",
+    "mesh_index": 1047,
+    "name": "1ROAD3_SUB11",
+    "material": "FrontColor35",
+    "node_type": "MESH",
+    "vertices": 373,
+    "triangles": 414,
+    "bounds_min": [
+      735.7309,
+      -2.8894,
+      1183.4675
+    ],
+    "bounds_max": [
+      767.492,
+      7.7256,
+      1196.6559
+    ]
+  },
+  {
+    "key": "mesh_001048",
+    "mesh_index": 1048,
+    "name": "1ROAD3_SUB10",
+    "material": "TABLE_TOP",
+    "node_type": "MESH",
+    "vertices": 12,
+    "triangles": 20,
+    "bounds_min": [
+      760.4424,
+      0.546,
+      1184.6871
+    ],
+    "bounds_max": [
+      762.1506,
+      0.5727,
+      1185.5817
+    ]
+  },
+  {
+    "key": "mesh_001049",
+    "mesh_index": 1049,
+    "name": "1ROAD3_SUB8",
+    "material": "FOREST1_6",
+    "node_type": "MESH",
+    "vertices": 8,
+    "triangles": 8,
+    "bounds_min": [
+      754.5342,
+      -1.1261,
+      1187.3098
+    ],
+    "bounds_max": [
+      766.4329,
+      0.0935,
+      1187.4998
+    ]
+  },
+  {
+    "key": "mesh_001050",
+    "mesh_index": 1050,
+    "name": "1ROAD3_SUB7",
+    "material": "FOREST1_5",
+    "node_type": "MESH",
+    "vertices": 8,
+    "triangles": 8,
+    "bounds_min": [
+      754.5738,
+      -1.1261,
+      1186.8429
+    ],
+    "bounds_max": [
+      766.104,
+      0.0935,
+      1187.778
+    ]
+  },
+  {
+    "key": "mesh_001051",
+    "mesh_index": 1051,
+    "name": "1ROAD3_SUB6",
+    "material": "dirt1",
+    "node_type": "MESH",
+    "vertices": 70,
+    "triangles": 104,
+    "bounds_min": [
+      743.2873,
+      -2.5528,
+      1181.7566
+    ],
+    "bounds_max": [
+      766.4329,
+      0.0618,
+      1196.0889
+    ]
+  },
+  {
+    "key": "mesh_001052",
+    "mesh_index": 1052,
+    "name": "1ROAD3_SUB5",
+    "material": "FOREST1_4",
+    "node_type": "MESH",
+    "vertices": 56,
+    "triangles": 80,
+    "bounds_min": [
+      754.3915,
+      -1.1261,
+      1186.8196
+    ],
+    "bounds_max": [
+      766.4559,
+      0.0935,
+      1187.7999
+    ]
+  },
+  {
+    "key": "mesh_001053",
+    "mesh_index": 1053,
+    "name": "1ROAD3_SUB4",
+    "material": "FOREST1_3",
+    "node_type": "MESH",
+    "vertices": 48,
+    "triangles": 48,
+    "bounds_min": [
+      754.3915,
+      -1.3101,
+      1186.8196
+    ],
+    "bounds_max": [
+      766.4559,
+      0.0618,
+      1187.7999
+    ]
+  },
+  {
+    "key": "mesh_001054",
+    "mesh_index": 1054,
+    "name": "1ROAD3_SUB3",
+    "material": "FOREST1_2",
+    "node_type": "MESH",
+    "vertices": 60,
+    "triangles": 72,
+    "bounds_min": [
+      754.4755,
+      -1.573,
+      1186.8958
+    ],
+    "bounds_max": [
+      766.3808,
+      -0.224,
+      1187.7281
+    ]
+  },
+  {
+    "key": "mesh_001055",
+    "mesh_index": 1055,
+    "name": "1ROAD3_SUB2",
+    "material": "FOREST1_1",
+    "node_type": "MESH",
+    "vertices": 48,
+    "triangles": 48,
+    "bounds_min": [
+      754.3915,
+      -1.1261,
+      1186.8196
+    ],
+    "bounds_max": [
+      766.4559,
+      0.0935,
+      1187.7999
+    ]
+  },
+  {
+    "key": "mesh_001056",
+    "mesh_index": 1056,
+    "name": "1ROAD3_SUB1",
+    "material": "FOREST1",
+    "node_type": "MESH",
+    "vertices": 60,
+    "triangles": 72,
+    "bounds_min": [
+      754.426,
+      -1.4415,
+      1186.8508
+    ],
+    "bounds_max": [
+      766.4251,
+      -0.1049,
+      1187.7705
+    ]
+  },
+  {
+    "key": "mesh_001762",
+    "mesh_index": 1762,
+    "name": "OBJ190_SUB8",
+    "material": "Polished_Concrete_New",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 4,
+    "bounds_min": [
+      -35.2837,
+      0.2578,
+      -2159.8904
+    ],
+    "bounds_max": [
+      -28.3494,
+      0.2578,
+      -2153.1948
+    ]
+  },
+  {
+    "key": "mesh_001763",
+    "mesh_index": 1763,
+    "name": "OBJ634_SUB8",
+    "material": "Polished_Concrete_New",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 4,
+    "bounds_min": [
+      708.4756,
+      -0.5107,
+      1215.8236
+    ],
+    "bounds_max": [
+      712.5804,
+      -0.5107,
+      1221.4276
+    ]
+  },
+  {
+    "key": "mesh_001982",
+    "mesh_index": 1982,
+    "name": "1ROAD2_SUB1",
+    "material": "mat122",
+    "node_type": "MESH",
+    "vertices": 339,
+    "triangles": 578,
+    "bounds_min": [
+      -20.4974,
+      3.0403,
+      -775.9924
+    ],
+    "bounds_max": [
+      -19.929,
+      3.6354,
+      -775.7973
+    ]
+  },
+  {
+    "key": "mesh_001983",
+    "mesh_index": 1983,
+    "name": "1ROAD2_SUB0",
+    "material": "mat121",
+    "node_type": "MESH",
+    "vertices": 29,
+    "triangles": 54,
+    "bounds_min": [
+      -20.2271,
+      1.1925,
+      -775.8826
+    ],
+    "bounds_max": [
+      -20.1862,
+      3.6227,
+      -775.8416
+    ]
+  },
+  {
+    "key": "mesh_001985",
+    "mesh_index": 1985,
+    "name": "1ROAD1_SUB49",
+    "material": "Material_58",
+    "node_type": "MESH",
+    "vertices": 12,
+    "triangles": 6,
+    "bounds_min": [
+      -31.6604,
+      1.9344,
+      869.4744
+    ],
+    "bounds_max": [
+      -31.4868,
+      1.9547,
+      871.9683
+    ]
+  },
+  {
+    "key": "mesh_001986",
+    "mesh_index": 1986,
+    "name": "1ROAD1_SUB48",
+    "material": "Wood_Bamboo",
+    "node_type": "MESH",
+    "vertices": 28,
+    "triangles": 18,
+    "bounds_min": [
+      -20.913,
+      -0.9431,
+      866.6259
+    ],
+    "bounds_max": [
+      -20.8111,
+      0.0469,
+      868.4257
+    ]
+  },
+  {
+    "key": "mesh_001987",
+    "mesh_index": 1987,
+    "name": "1ROAD1_SUB47",
+    "material": "interior_2",
+    "node_type": "MESH",
+    "vertices": 16,
+    "triangles": 8,
+    "bounds_min": [
+      -20.913,
+      -0.9431,
+      866.6259
+    ],
+    "bounds_max": [
+      -20.8096,
+      0.0469,
+      868.4257
+    ]
+  },
+  {
+    "key": "mesh_001988",
+    "mesh_index": 1988,
+    "name": "1ROAD1_SUB46",
+    "material": "tool_board",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      -28.6529,
+      -0.8501,
+      866.2771
+    ],
+    "bounds_max": [
+      -26.4148,
+      0.3299,
+      866.3684
+    ]
+  },
+  {
+    "key": "mesh_001989",
+    "mesh_index": 1989,
+    "name": "1ROAD1_SUB45",
+    "material": "toolbox",
+    "node_type": "MESH",
+    "vertices": 9,
+    "triangles": 5,
+    "bounds_min": [
+      -30.6473,
+      -1.793,
+      866.689
+    ],
+    "bounds_max": [
+      -21.7172,
+      -1.093,
+      868.4084
+    ]
+  },
+  {
+    "key": "mesh_001990",
+    "mesh_index": 1990,
+    "name": "1ROAD1_SUB44",
+    "material": "doorint1",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      -18.8199,
+      -1.793,
+      868.4998
+    ],
+    "bounds_max": [
+      -17.521,
+      -0.033,
+      868.5529
+    ]
+  },
+  {
+    "key": "mesh_001991",
+    "mesh_index": 1991,
+    "name": "1ROAD1_SUB43",
+    "material": "garageenterence_2",
+    "node_type": "MESH",
+    "vertices": 20,
+    "triangles": 10,
+    "bounds_min": [
+      -31.2668,
+      1.0918,
+      869.4497
+    ],
+    "bounds_max": [
+      -31.1553,
+      1.9318,
+      871.938
+    ]
+  },
+  {
+    "key": "mesh_001992",
+    "mesh_index": 1992,
+    "name": "1ROAD1_SUB42",
+    "material": "garag",
+    "node_type": "MESH",
+    "vertices": 30,
+    "triangles": 20,
+    "bounds_min": [
+      -2.9003,
+      -1.793,
+      871.5938
+    ],
+    "bounds_max": [
+      -2.6822,
+      1.262,
+      875.7617
+    ]
+  },
+  {
+    "key": "mesh_001993",
+    "mesh_index": 1993,
+    "name": "1ROAD1_SUB41",
+    "material": "JAPFACFLAG1",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      -24.9205,
+      0.9401,
+      869.0489
+    ],
+    "bounds_max": [
+      -24.7761,
+      1.7001,
+      872.5879
+    ]
+  },
+  {
+    "key": "mesh_001994",
+    "mesh_index": 1994,
+    "name": "1ROAD1_SUB40",
+    "material": "JAPFACFLAG",
+    "node_type": "MESH",
+    "vertices": 13,
+    "triangles": 7,
+    "bounds_min": [
+      -24.9205,
+      0.9401,
+      869.0489
+    ],
+    "bounds_max": [
+      -24.7661,
+      1.7001,
+      872.5883
+    ]
+  },
+  {
+    "key": "mesh_001995",
+    "mesh_index": 1995,
+    "name": "1ROAD1_SUB39",
+    "material": "Aluminum4",
+    "node_type": "MESH",
+    "vertices": 33,
+    "triangles": 17,
+    "bounds_min": [
+      -30.6473,
+      -1.793,
+      866.2486
+    ],
+    "bounds_max": [
+      -21.0074,
+      -1.093,
+      868.4258
+    ]
+  },
+  {
+    "key": "mesh_001996",
+    "mesh_index": 1996,
+    "name": "1ROAD1_SUB38",
+    "material": "Blinds_Vertical_Pattern4",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      -2.8693,
+      -1.793,
+      871.5938
+    ],
+    "bounds_max": [
+      -2.6223,
+      -1.793,
+      875.7644
+    ]
+  },
+  {
+    "key": "mesh_001997",
+    "mesh_index": 1997,
+    "name": "1ROAD1_SUB37",
+    "material": "Material_57",
+    "node_type": "MESH",
+    "vertices": 8,
+    "triangles": 4,
+    "bounds_min": [
+      -3.2702,
+      -0.2293,
+      863.886
+    ],
+    "bounds_max": [
+      -2.3763,
+      1.3344,
+      883.8029
+    ]
+  },
+  {
+    "key": "mesh_001998",
+    "mesh_index": 1998,
+    "name": "1ROAD1_SUB36",
+    "material": "Material_56",
+    "node_type": "MESH",
+    "vertices": 94,
+    "triangles": 54,
+    "bounds_min": [
+      -32.8808,
+      -1.793,
+      863.0843
+    ],
+    "bounds_max": [
+      -17.2724,
+      1.6005,
+      911.7393
+    ]
+  },
+  {
+    "key": "mesh_001999",
+    "mesh_index": 1999,
+    "name": "1ROAD1_SUB35",
+    "material": "maindoor",
+    "node_type": "MESH",
+    "vertices": 15,
+    "triangles": 11,
+    "bounds_min": [
+      -27.2791,
+      -1.793,
+      862.5834
+    ],
+    "bounds_max": [
+      -24.3003,
+      1.007,
+      862.7543
+    ]
+  },
+  {
+    "key": "mesh_002000",
+    "mesh_index": 2000,
+    "name": "1ROAD1_SUB34",
+    "material": "Material_55",
+    "node_type": "MESH",
+    "vertices": 6,
+    "triangles": 4,
+    "bounds_min": [
+      -30.8682,
+      1.3344,
+      862.4145
+    ],
+    "bounds_max": [
+      -17.263,
+      2.147,
+      863.0542
+    ]
+  },
+  {
+    "key": "mesh_002001",
+    "mesh_index": 2001,
+    "name": "1ROAD1_SUB33",
+    "material": "riepuserviss",
+    "node_type": "MESH",
+    "vertices": 5,
+    "triangles": 3,
+    "bounds_min": [
+      -11.8855,
+      1.3344,
+      863.307
+    ],
+    "bounds_max": [
+      -2.2705,
+      2.147,
+      863.7591
+    ]
+  },
+  {
+    "key": "mesh_002002",
+    "mesh_index": 2002,
+    "name": "1ROAD1_SUB32",
+    "material": "window",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      -30.3944,
+      -1.2717,
+      862.5469
+    ],
+    "bounds_max": [
+      -27.9271,
+      1.1983,
+      862.6629
+    ]
+  },
+  {
+    "key": "mesh_002003",
+    "mesh_index": 2003,
+    "name": "1ROAD1_SUB31",
+    "material": "windows_1",
+    "node_type": "MESH",
+    "vertices": 161,
+    "triangles": 139,
+    "bounds_min": [
+      -33.2294,
+      -1.793,
+      904.575
+    ],
+    "bounds_max": [
+      -32.5886,
+      2.147,
+      913.9437
+    ]
+  },
+  {
+    "key": "mesh_002004",
+    "mesh_index": 2004,
+    "name": "1ROAD1_SUB30",
+    "material": "Material_54",
+    "node_type": "MESH",
+    "vertices": 42,
+    "triangles": 32,
+    "bounds_min": [
+      -25.7661,
+      -1.793,
+      862.0977
+    ],
+    "bounds_max": [
+      -20.8713,
+      1.3344,
+      862.8845
+    ]
+  },
+  {
+    "key": "mesh_002005",
+    "mesh_index": 2005,
+    "name": "1ROAD1_SUB29",
+    "material": "Material_53",
+    "node_type": "MESH",
+    "vertices": 42,
+    "triangles": 26,
+    "bounds_min": [
+      -30.8682,
+      -1.793,
+      862.4145
+    ],
+    "bounds_max": [
+      -25.7661,
+      1.3344,
+      862.7543
+    ]
+  },
+  {
+    "key": "mesh_002006",
+    "mesh_index": 2006,
+    "name": "1ROAD1_SUB28",
+    "material": "_8",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      -17.263,
+      1.3344,
+      863.0542
+    ],
+    "bounds_max": [
+      -11.8855,
+      2.147,
+      863.307
+    ]
+  },
+  {
+    "key": "mesh_002007",
+    "mesh_index": 2007,
+    "name": "1ROAD1_SUB27",
+    "material": "trash",
+    "node_type": "MESH",
+    "vertices": 41,
+    "triangles": 23,
+    "bounds_min": [
+      -25.7708,
+      -1.7885,
+      862.095
+    ],
+    "bounds_max": [
+      -24.274,
+      -0.3705,
+      862.7543
+    ]
+  },
+  {
+    "key": "mesh_002008",
+    "mesh_index": 2008,
+    "name": "1ROAD1_SUB26",
+    "material": "Material6",
+    "node_type": "MESH",
+    "vertices": 12,
+    "triangles": 8,
+    "bounds_min": [
+      -34.7693,
+      -1.793,
+      913.9437
+    ],
+    "bounds_max": [
+      -32.9709,
+      2.147,
+      934.9991
+    ]
+  },
+  {
+    "key": "mesh_002009",
+    "mesh_index": 2009,
+    "name": "1ROAD1_SUB25",
+    "material": "Vegetation_Juniper2",
+    "node_type": "MESH",
+    "vertices": 681,
+    "triangles": 413,
+    "bounds_min": [
+      -34.7693,
+      -1.793,
+      906.8152
+    ],
+    "bounds_max": [
+      -32.6809,
+      2.147,
+      934.9991
+    ]
+  },
+  {
+    "key": "mesh_002010",
+    "mesh_index": 2010,
+    "name": "1ROAD1_SUB24",
+    "material": "Metal_Rusted",
+    "node_type": "MESH",
+    "vertices": 14,
+    "triangles": 8,
+    "bounds_min": [
+      -32.6818,
+      1.0743,
+      903.9723
+    ],
+    "bounds_max": [
+      -32.5642,
+      3.497,
+      904.1649
+    ]
+  },
+  {
+    "key": "mesh_002011",
+    "mesh_index": 2011,
+    "name": "1ROAD1_SUB23",
+    "material": "garage3",
+    "node_type": "MESH",
+    "vertices": 23,
+    "triangles": 15,
+    "bounds_min": [
+      -32.6818,
+      -1.793,
+      899.2405
+    ],
+    "bounds_max": [
+      -32.3709,
+      3.497,
+      904.575
+    ]
+  },
+  {
+    "key": "mesh_002012",
+    "mesh_index": 2012,
+    "name": "1ROAD1_SUB22",
+    "material": "holyshit",
+    "node_type": "MESH",
+    "vertices": 116,
+    "triangles": 76,
+    "bounds_min": [
+      -34.6606,
+      -1.793,
+      935.2614
+    ],
+    "bounds_max": [
+      -33.8408,
+      2.147,
+      948.5457
+    ]
+  },
+  {
+    "key": "mesh_002013",
+    "mesh_index": 2013,
+    "name": "1ROAD1_SUB21",
+    "material": "garageenterence",
+    "node_type": "MESH",
+    "vertices": 12,
+    "triangles": 12,
+    "bounds_min": [
+      -31.3007,
+      -1.793,
+      868.5271
+    ],
+    "bounds_max": [
+      -31.1176,
+      2.147,
+      873.0137
+    ]
+  },
+  {
+    "key": "mesh_002014",
+    "mesh_index": 2014,
+    "name": "1ROAD1_SUB20",
+    "material": "garageenterence_1",
+    "node_type": "MESH",
+    "vertices": 60,
+    "triangles": 48,
+    "bounds_min": [
+      -31.2613,
+      -1.793,
+      863.7451
+    ],
+    "bounds_max": [
+      -5.5893,
+      1.0501,
+      873.7729
+    ]
+  },
+  {
+    "key": "mesh_002015",
+    "mesh_index": 2015,
+    "name": "1ROAD1_SUB19",
+    "material": "garagedoor",
+    "node_type": "MESH",
+    "vertices": 56,
+    "triangles": 32,
+    "bounds_min": [
+      -34.1773,
+      -1.793,
+      877.1121
+    ],
+    "bounds_max": [
+      -31.4333,
+      2.147,
+      943.5059
+    ]
+  },
+  {
+    "key": "mesh_002016",
+    "mesh_index": 2016,
+    "name": "1ROAD1_SUB18",
+    "material": "Roofing_Shingles_GAF_Estates3",
+    "node_type": "MESH",
+    "vertices": 12,
+    "triangles": 8,
+    "bounds_min": [
+      -34.4524,
+      0.9498,
+      899.32
+    ],
+    "bounds_max": [
+      -32.3773,
+      2.0231,
+      904.4609
+    ]
+  },
+  {
+    "key": "mesh_002017",
+    "mesh_index": 2017,
+    "name": "1ROAD1_SUB17",
+    "material": "Cladding_Weathered",
+    "node_type": "MESH",
+    "vertices": 247,
+    "triangles": 147,
+    "bounds_min": [
+      -34.4524,
+      -1.8102,
+      899.32
+    ],
+    "bounds_max": [
+      -32.3773,
+      2.0231,
+      904.4609
+    ]
+  },
+  {
+    "key": "mesh_002018",
+    "mesh_index": 2018,
+    "name": "1ROAD1_SUB16",
+    "material": "Concrete_Block_Layers2",
+    "node_type": "MESH",
+    "vertices": 7,
+    "triangles": 5,
+    "bounds_min": [
+      -3.1703,
+      1.3344,
+      863.7591
+    ],
+    "bounds_max": [
+      -2.2705,
+      2.147,
+      883.8074
+    ]
+  },
+  {
+    "key": "mesh_002019",
+    "mesh_index": 2019,
+    "name": "1ROAD1_SUB15",
+    "material": "Metal_Seamed4",
+    "node_type": "MESH",
+    "vertices": 253,
+    "triangles": 155,
+    "bounds_min": [
+      -35.0736,
+      -1.512,
+      862.4145
+    ],
+    "bounds_max": [
+      -2.2705,
+      4.427,
+      966.423
+    ]
+  },
+  {
+    "key": "mesh_002020",
+    "mesh_index": 2020,
+    "name": "1ROAD1_SUB14",
+    "material": "pinkwall",
+    "node_type": "MESH",
+    "vertices": 114,
+    "triangles": 62,
+    "bounds_min": [
+      -20.8807,
+      -1.793,
+      862.8845
+    ],
+    "bounds_max": [
+      -2.2705,
+      1.3344,
+      883.8074
+    ]
+  },
+  {
+    "key": "mesh_002021",
+    "mesh_index": 2021,
+    "name": "1ROAD1_SUB13",
+    "material": "windows11",
+    "node_type": "MESH",
+    "vertices": 21,
+    "triangles": 11,
+    "bounds_min": [
+      -31.468,
+      -1.793,
+      862.4145
+    ],
+    "bounds_max": [
+      -4.5749,
+      2.147,
+      937.0836
+    ]
+  },
+  {
+    "key": "mesh_002022",
+    "mesh_index": 2022,
+    "name": "1ROAD1_SUB12",
+    "material": "windows10",
+    "node_type": "MESH",
+    "vertices": 90,
+    "triangles": 60,
+    "bounds_min": [
+      -35.0736,
+      -1.793,
+      880.9832
+    ],
+    "bounds_max": [
+      -31.5415,
+      2.147,
+      965.473
+    ]
+  },
+  {
+    "key": "mesh_002023",
+    "mesh_index": 2023,
+    "name": "1ROAD1_SUB11",
+    "material": "brick",
+    "node_type": "MESH",
+    "vertices": 28,
+    "triangles": 14,
+    "bounds_min": [
+      -35.0736,
+      -1.793,
+      882.7987
+    ],
+    "bounds_max": [
+      -3.1703,
+      4.427,
+      966.423
+    ]
+  },
+  {
+    "key": "mesh_002024",
+    "mesh_index": 2024,
+    "name": "1ROAD1_SUB10",
+    "material": "Material_52",
+    "node_type": "MESH",
+    "vertices": 16,
+    "triangles": 10,
+    "bounds_min": [
+      -12.0671,
+      -1.793,
+      883.8074
+    ],
+    "bounds_max": [
+      -3.1703,
+      4.427,
+      914.7968
+    ]
+  },
+  {
+    "key": "mesh_002025",
+    "mesh_index": 2025,
+    "name": "1ROAD1_SUB9",
+    "material": "interior",
+    "node_type": "MESH",
+    "vertices": 197,
+    "triangles": 131,
+    "bounds_min": [
+      -30.851,
+      -1.793,
+      866.1771
+    ],
+    "bounds_max": [
+      -14.3129,
+      1.7001,
+      873.6523
+    ]
+  },
+  {
+    "key": "mesh_002026",
+    "mesh_index": 2026,
+    "name": "1ROAD1_SUB8",
+    "material": "KNFLAG",
+    "node_type": "MESH",
+    "vertices": 17,
+    "triangles": 9,
+    "bounds_min": [
+      -21.1353,
+      0.7601,
+      868.4836
+    ],
+    "bounds_max": [
+      -20.8855,
+      1.7001,
+      873.3821
+    ]
+  },
+  {
+    "key": "mesh_002027",
+    "mesh_index": 2027,
+    "name": "1ROAD1_SUB7",
+    "material": "_Color_A11_1",
+    "node_type": "MESH",
+    "vertices": 1358,
+    "triangles": 938,
+    "bounds_min": [
+      -25.9294,
+      -1.7823,
+      866.9575
+    ],
+    "bounds_max": [
+      -24.5099,
+      -0.4361,
+      868.2131
+    ]
+  },
+  {
+    "key": "mesh_002028",
+    "mesh_index": 2028,
+    "name": "1ROAD1_SUB6",
+    "material": "_Color_008_1",
+    "node_type": "MESH",
+    "vertices": 1520,
+    "triangles": 920,
+    "bounds_min": [
+      -25.934,
+      -1.8014,
+      866.9632
+    ],
+    "bounds_max": [
+      -24.5408,
+      -1.7379,
+      868.2102
+    ]
+  },
+  {
+    "key": "mesh_002029",
+    "mesh_index": 2029,
+    "name": "1ROAD1_SUB5",
+    "material": "_Wood_Cherry_Original_2",
+    "node_type": "MESH",
+    "vertices": 19,
+    "triangles": 11,
+    "bounds_min": [
+      -28.5178,
+      -1.031,
+      866.405
+    ],
+    "bounds_max": [
+      -26.423,
+      -1.0183,
+      866.9202
+    ]
+  },
+  {
+    "key": "mesh_002030",
+    "mesh_index": 2030,
+    "name": "1ROAD1_SUB4",
+    "material": "Color_M04",
+    "node_type": "MESH",
+    "vertices": 192,
+    "triangles": 184,
+    "bounds_min": [
+      -28.4656,
+      -1.7422,
+      866.4572
+    ],
+    "bounds_max": [
+      -26.4752,
+      -1.6914,
+      866.868
+    ]
+  },
+  {
+    "key": "mesh_002031",
+    "mesh_index": 2031,
+    "name": "1ROAD1_SUB3",
+    "material": "Metal_Steel_Textured_White1",
+    "node_type": "MESH",
+    "vertices": 316,
+    "triangles": 333,
+    "bounds_min": [
+      -34.8447,
+      -1.793,
+      866.405
+    ],
+    "bounds_max": [
+      -26.423,
+      -1.031,
+      945.1351
+    ]
+  },
+  {
+    "key": "mesh_002032",
+    "mesh_index": 2032,
+    "name": "1ROAD1_SUB2",
+    "material": "Color_M08",
+    "node_type": "MESH",
+    "vertices": 2400,
+    "triangles": 1514,
+    "bounds_min": [
+      -28.5178,
+      -1.793,
+      866.405
+    ],
+    "bounds_max": [
+      -26.423,
+      -1.0183,
+      866.9255
+    ]
+  },
+  {
+    "key": "mesh_002033",
+    "mesh_index": 2033,
+    "name": "1ROAD1_SUB1",
+    "material": "Metal_Steel_Textured_White",
+    "node_type": "MESH",
+    "vertices": 42,
+    "triangles": 26,
+    "bounds_min": [
+      -21.5553,
+      -1.7794,
+      869.8857
+    ],
+    "bounds_max": [
+      -20.8327,
+      -1.653,
+      872.3461
+    ]
+  },
+  {
+    "key": "mesh_002034",
+    "mesh_index": 2034,
+    "name": "1ROAD1_SUB0",
+    "material": "FrontColor15",
+    "node_type": "MESH",
+    "vertices": 582,
+    "triangles": 422,
+    "bounds_min": [
+      -34.3509,
+      -1.793,
+      862.437
+    ],
+    "bounds_max": [
+      -2.6223,
+      2.147,
+      947.7608
+    ]
+  },
+  {
+    "key": "mesh_002046",
+    "mesh_index": 2046,
+    "name": "OBJ154_SUB14",
+    "material": "Concrete_Block_Layers",
+    "node_type": "MESH",
+    "vertices": 56,
+    "triangles": 28,
+    "bounds_min": [
+      -171.0276,
+      0.3867,
+      -442.9046
+    ],
+    "bounds_max": [
+      -130.2241,
+      3.3875,
+      -420.244
+    ]
+  },
+  {
+    "key": "mesh_002064",
+    "mesh_index": 2064,
+    "name": "OBJ153_SUB16",
+    "material": "_Concrete_Tile_",
+    "node_type": "MESH",
+    "vertices": 24,
+    "triangles": 12,
+    "bounds_min": [
+      265.2816,
+      0.6031,
+      946.0193
+    ],
+    "bounds_max": [
+      310.2706,
+      5.0626,
+      987.1209
+    ]
+  },
+  {
+    "key": "mesh_002078",
+    "mesh_index": 2078,
+    "name": "OBJ153_SUB2",
+    "material": "Concrete_Tile",
+    "node_type": "MESH",
+    "vertices": 84,
+    "triangles": 62,
+    "bounds_min": [
+      200.6294,
+      -2.2986,
+      942.3575
+    ],
+    "bounds_max": [
+      329.5076,
+      6.5845,
+      1018.5536
+    ]
+  },
+  {
+    "key": "mesh_002255",
+    "mesh_index": 2255,
+    "name": "1ROAD0_SUB34",
+    "material": "Material_4",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      151.1786,
+      6.537,
+      -299.495
+    ],
+    "bounds_max": [
+      163.963,
+      12.3291,
+      -294.621
+    ]
+  },
+  {
+    "key": "mesh_002256",
+    "mesh_index": 2256,
+    "name": "1ROAD0_SUB33",
+    "material": "Wood__Floor",
+    "node_type": "MESH",
+    "vertices": 8,
+    "triangles": 4,
+    "bounds_min": [
+      51.0741,
+      -0.7035,
+      -309.713
+    ],
+    "bounds_max": [
+      61.1753,
+      3.3149,
+      -282.7945
+    ]
+  },
+  {
+    "key": "mesh_002257",
+    "mesh_index": 2257,
+    "name": "1ROAD0_SUB32",
+    "material": "rimidoor2",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      54.0764,
+      3.1867,
+      -300.4909
+    ],
+    "bounds_max": [
+      56.335,
+      7.3758,
+      -294.4943
+    ]
+  },
+  {
+    "key": "mesh_002258",
+    "mesh_index": 2258,
+    "name": "1ROAD0_SUB31",
+    "material": "WallMain_1",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      54.4768,
+      -0.6072,
+      -300.6726
+    ],
+    "bounds_max": [
+      56.7638,
+      3.2353,
+      -294.6002
+    ]
+  },
+  {
+    "key": "mesh_002259",
+    "mesh_index": 2259,
+    "name": "1ROAD0_SUB30",
+    "material": "Olympic",
+    "node_type": "MESH",
+    "vertices": 180,
+    "triangles": 118,
+    "bounds_min": [
+      139.8309,
+      -0.8181,
+      -309.714
+    ],
+    "bounds_max": [
+      151.1659,
+      12.4684,
+      -304.8925
+    ]
+  },
+  {
+    "key": "mesh_002260",
+    "mesh_index": 2260,
+    "name": "1ROAD0_SUB29",
+    "material": "Material_3",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      151.1646,
+      6.5804,
+      -305.0899
+    ],
+    "bounds_max": [
+      164.0629,
+      12.4025,
+      -299.6943
+    ]
+  },
+  {
+    "key": "mesh_002261",
+    "mesh_index": 2261,
+    "name": "1ROAD0_SUB28",
+    "material": "Material_2",
+    "node_type": "MESH",
+    "vertices": 10,
+    "triangles": 8,
+    "bounds_min": [
+      97.1153,
+      -1.0599,
+      -287.7177
+    ],
+    "bounds_max": [
+      142.4899,
+      -0.8867,
+      -255.1213
+    ]
+  },
+  {
+    "key": "mesh_002262",
+    "mesh_index": 2262,
+    "name": "1ROAD0_SUB27",
+    "material": "warehouse_door",
+    "node_type": "MESH",
+    "vertices": 16,
+    "triangles": 8,
+    "bounds_min": [
+      112.3499,
+      -1.0428,
+      -260.5
+    ],
+    "bounds_max": [
+      113.9462,
+      3.2495,
+      -257.0854
+    ]
+  },
+  {
+    "key": "mesh_002263",
+    "mesh_index": 2263,
+    "name": "1ROAD0_SUB26",
+    "material": "laipniludzam",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      125.8281,
+      -0.7295,
+      -315.5041
+    ],
+    "bounds_max": [
+      136.1914,
+      2.2393,
+      -311.1788
+    ]
+  },
+  {
+    "key": "mesh_002264",
+    "mesh_index": 2264,
+    "name": "1ROAD0_SUB25",
+    "material": "DoorsRimi",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      110.8587,
+      -0.5932,
+      -322.7455
+    ],
+    "bounds_max": [
+      114.4143,
+      2.4844,
+      -321.2496
+    ]
+  },
+  {
+    "key": "mesh_002265",
+    "mesh_index": 2265,
+    "name": "1ROAD0_SUB24",
+    "material": "RimiMain",
+    "node_type": "MESH",
+    "vertices": 16,
+    "triangles": 8,
+    "bounds_min": [
+      106.4887,
+      -0.6168,
+      -324.8005
+    ],
+    "bounds_max": [
+      118.6794,
+      2.512,
+      -319.7147
+    ]
+  },
+  {
+    "key": "mesh_002266",
+    "mesh_index": 2266,
+    "name": "1ROAD0_SUB23",
+    "material": "Rimi2",
+    "node_type": "MESH",
+    "vertices": 28,
+    "triangles": 18,
+    "bounds_min": [
+      106.0103,
+      2.4397,
+      -325.9978
+    ],
+    "bounds_max": [
+      119.1894,
+      3.586,
+      -318.5344
+    ]
+  },
+  {
+    "key": "mesh_002267",
+    "mesh_index": 2267,
+    "name": "1ROAD0_SUB22",
+    "material": "RimiGailiezers",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      106.5011,
+      3.5067,
+      -324.7715
+    ],
+    "bounds_max": [
+      118.7078,
+      11.957,
+      -319.6482
+    ]
+  },
+  {
+    "key": "mesh_002268",
+    "mesh_index": 2268,
+    "name": "1ROAD0_SUB21",
+    "material": "_3",
+    "node_type": "MESH",
+    "vertices": 42,
+    "triangles": 24,
+    "bounds_min": [
+      54.0764,
+      -0.623,
+      -324.8005
+    ],
+    "bounds_max": [
+      164.0629,
+      12.3261,
+      -294.4943
+    ]
+  },
+  {
+    "key": "mesh_002269",
+    "mesh_index": 2269,
+    "name": "1ROAD0_SUB20",
+    "material": "wall3",
+    "node_type": "MESH",
+    "vertices": 28,
+    "triangles": 14,
+    "bounds_min": [
+      94.2932,
+      -0.6636,
+      -328.5607
+    ],
+    "bounds_max": [
+      124.9797,
+      2.5748,
+      -315.738
+    ]
+  },
+  {
+    "key": "mesh_002270",
+    "mesh_index": 2270,
+    "name": "1ROAD0_SUB19",
+    "material": "_2",
+    "node_type": "MESH",
+    "vertices": 29,
+    "triangles": 11,
+    "bounds_min": [
+      92.1018,
+      -0.4565,
+      -335.8028
+    ],
+    "bounds_max": [
+      93.7546,
+      1.3333,
+      -331.7125
+    ]
+  },
+  {
+    "key": "mesh_002271",
+    "mesh_index": 2271,
+    "name": "1ROAD0_SUB18",
+    "material": "Omniva",
+    "node_type": "MESH",
+    "vertices": 99,
+    "triangles": 79,
+    "bounds_min": [
+      92.5712,
+      -0.4565,
+      -335.8028
+    ],
+    "bounds_max": [
+      93.7546,
+      1.3329,
+      -331.853
+    ]
+  },
+  {
+    "key": "mesh_002272",
+    "mesh_index": 2272,
+    "name": "1ROAD0_SUB17",
+    "material": "Siets_2",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      86.4645,
+      8.4053,
+      -342.5835
+    ],
+    "bounds_max": [
+      89.7134,
+      9.1428,
+      -341.2188
+    ]
+  },
+  {
+    "key": "mesh_002273",
+    "mesh_index": 2273,
+    "name": "1ROAD0_SUB16",
+    "material": "zoo_1",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      86.7915,
+      7.0827,
+      -342.4542
+    ],
+    "bounds_max": [
+      89.322,
+      8.1639,
+      -341.3884
+    ]
+  },
+  {
+    "key": "mesh_002274",
+    "mesh_index": 2274,
+    "name": "1ROAD0_SUB15",
+    "material": "aptieka2",
+    "node_type": "MESH",
+    "vertices": 20,
+    "triangles": 10,
+    "bounds_min": [
+      76.6119,
+      8.0638,
+      -346.719
+    ],
+    "bounds_max": [
+      78.568,
+      9.0184,
+      -345.8259
+    ]
+  },
+  {
+    "key": "mesh_002275",
+    "mesh_index": 2275,
+    "name": "1ROAD0_SUB14",
+    "material": "siena2",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      80.2871,
+      4.8544,
+      -345.1152
+    ],
+    "bounds_max": [
+      84.9368,
+      9.4363,
+      -343.1417
+    ]
+  },
+  {
+    "key": "mesh_002276",
+    "mesh_index": 2276,
+    "name": "1ROAD0_SUB13",
+    "material": "Sumele_Hair2",
+    "node_type": "MESH",
+    "vertices": 74,
+    "triangles": 52,
+    "bounds_min": [
+      41.1496,
+      7.267,
+      -355.1705
+    ],
+    "bounds_max": [
+      164.0629,
+      12.4684,
+      -223.9197
+    ]
+  },
+  {
+    "key": "mesh_002277",
+    "mesh_index": 2277,
+    "name": "1ROAD0_SUB12",
+    "material": "Sumele_Jewelry2",
+    "node_type": "MESH",
+    "vertices": 32,
+    "triangles": 16,
+    "bounds_min": [
+      70.9063,
+      7.0823,
+      -346.2095
+    ],
+    "bounds_max": [
+      89.322,
+      9.0892,
+      -341.3238
+    ]
+  },
+  {
+    "key": "mesh_002278",
+    "mesh_index": 2278,
+    "name": "1ROAD0_SUB11",
+    "material": "Anda",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      70.9063,
+      7.3722,
+      -346.2095
+    ],
+    "bounds_max": [
+      72.8424,
+      9.0892,
+      -345.3719
+    ]
+  },
+  {
+    "key": "mesh_002279",
+    "mesh_index": 2279,
+    "name": "1ROAD0_SUB10",
+    "material": "Siets",
+    "node_type": "MESH",
+    "vertices": 68,
+    "triangles": 52,
+    "bounds_min": [
+      68.7843,
+      4.8446,
+      -347.1603
+    ],
+    "bounds_max": [
+      90.6782,
+      9.466,
+      -340.7374
+    ]
+  },
+  {
+    "key": "mesh_002280",
+    "mesh_index": 2280,
+    "name": "1ROAD0_SUB9",
+    "material": "Material_1",
+    "node_type": "MESH",
+    "vertices": 8,
+    "triangles": 4,
+    "bounds_min": [
+      41.1391,
+      4.9678,
+      -354.9295
+    ],
+    "bounds_max": [
+      46.2336,
+      8.5391,
+      -342.3842
+    ]
+  },
+  {
+    "key": "mesh_002281",
+    "mesh_index": 2281,
+    "name": "1ROAD0_SUB8",
+    "material": "pizza3",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      54.7196,
+      0.0461,
+      -349.6935
+    ],
+    "bounds_max": [
+      55.265,
+      1.3466,
+      -349.4667
+    ]
+  },
+  {
+    "key": "mesh_002282",
+    "mesh_index": 2282,
+    "name": "1ROAD0_SUB7",
+    "material": "Pizza1",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      54.0147,
+      0.0495,
+      -349.9769
+    ],
+    "bounds_max": [
+      54.6747,
+      1.3508,
+      -349.704
+    ]
+  },
+  {
+    "key": "mesh_002283",
+    "mesh_index": 2283,
+    "name": "1ROAD0_SUB6",
+    "material": "pizzadoor",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      55.3136,
+      0.0464,
+      -349.4547
+    ],
+    "bounds_max": [
+      55.7299,
+      1.3401,
+      -349.2798
+    ]
+  },
+  {
+    "key": "mesh_002284",
+    "mesh_index": 2284,
+    "name": "1ROAD0_SUB5",
+    "material": "Wall2",
+    "node_type": "MESH",
+    "vertices": 221,
+    "triangles": 147,
+    "bounds_min": [
+      53.4825,
+      2.0388,
+      -350.1465
+    ],
+    "bounds_max": [
+      68.9001,
+      8.4681,
+      -343.9116
+    ]
+  },
+  {
+    "key": "mesh_002285",
+    "mesh_index": 2285,
+    "name": "1ROAD0_SUB4",
+    "material": "Marc_Wrist",
+    "node_type": "MESH",
+    "vertices": 19,
+    "triangles": 10,
+    "bounds_min": [
+      41.1391,
+      4.9678,
+      -355.1949
+    ],
+    "bounds_max": [
+      53.5762,
+      8.5401,
+      -342.4087
+    ]
+  },
+  {
+    "key": "mesh_002286",
+    "mesh_index": 2286,
+    "name": "1ROAD0_SUB3",
+    "material": "Material3",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 2,
+    "bounds_min": [
+      41.4187,
+      5.0007,
+      -355.1949
+    ],
+    "bounds_max": [
+      53.5762,
+      8.5401,
+      -350.2874
+    ]
+  },
+  {
+    "key": "mesh_002287",
+    "mesh_index": 2287,
+    "name": "1ROAD0_SUB2",
+    "material": "Wall1",
+    "node_type": "MESH",
+    "vertices": 51,
+    "triangles": 37,
+    "bounds_min": [
+      41.3285,
+      -1.0624,
+      -355.046
+    ],
+    "bounds_max": [
+      164.0456,
+      7.7903,
+      -255.0627
+    ]
+  },
+  {
+    "key": "mesh_002288",
+    "mesh_index": 2288,
+    "name": "1ROAD0_SUB1",
+    "material": "WallMain",
+    "node_type": "MESH",
+    "vertices": 462,
+    "triangles": 296,
+    "bounds_min": [
+      41.3285,
+      -1.1842,
+      -355.046
+    ],
+    "bounds_max": [
+      164.0456,
+      12.4684,
+      -223.9197
+    ]
+  },
+  {
+    "key": "mesh_002289",
+    "mesh_index": 2289,
+    "name": "1ROAD0_SUB0",
+    "material": "FrontColor8",
+    "node_type": "MESH",
+    "vertices": 80,
+    "triangles": 72,
+    "bounds_min": [
+      41.3285,
+      -1.1842,
+      -355.046
+    ],
+    "bounds_max": [
+      164.0231,
+      8.3797,
+      -223.9808
+    ]
+  },
+  {
+    "key": "mesh_003205",
+    "mesh_index": 3205,
+    "name": "OBJ11_SUB1",
+    "material": "Concrete_Block_8x8_Gray",
+    "node_type": "MESH",
+    "vertices": 371,
+    "triangles": 201,
+    "bounds_min": [
+      364.5717,
+      0.3549,
+      -939.7607
+    ],
+    "bounds_max": [
+      371.2285,
+      6.0195,
+      -933.0528
+    ]
+  },
+  {
+    "key": "mesh_003739",
+    "mesh_index": 3739,
+    "name": "OBJ737_SUB0",
+    "material": "concrete",
+    "node_type": "MESH",
+    "vertices": 5546,
+    "triangles": 3556,
+    "bounds_min": [
+      80.5893,
+      -3.4033,
+      351.3449
+    ],
+    "bounds_max": [
+      147.2431,
+      6.7741,
+      455.8836
+    ]
+  },
+  {
+    "key": "mesh_003740",
+    "mesh_index": 3740,
+    "name": "OBJ759_SUB0",
+    "material": "concrete",
+    "node_type": "MESH",
+    "vertices": 5546,
+    "triangles": 3556,
+    "bounds_min": [
+      -2105.4878,
+      0.9121,
+      1556.9778
+    ],
+    "bounds_max": [
+      -1895.8331,
+      10.6901,
+      1648.059
+    ]
+  },
+  {
+    "key": "mesh_003741",
+    "mesh_index": 3741,
+    "name": "OBJ738_SUB0",
+    "material": "concrete",
+    "node_type": "MESH",
+    "vertices": 5546,
+    "triangles": 3556,
+    "bounds_min": [
+      61.2545,
+      -3.4492,
+      252.8036
+    ],
+    "bounds_max": [
+      151.6619,
+      6.7155,
+      351.889
+    ]
+  },
+  {
+    "key": "mesh_003742",
+    "mesh_index": 3742,
+    "name": "OBJ470_SUB0",
+    "material": "concrete",
+    "node_type": "MESH",
+    "vertices": 5546,
+    "triangles": 3556,
+    "bounds_min": [
+      -2363.3608,
+      1.0693,
+      636.9006
+    ],
+    "bounds_max": [
+      -1984.7511,
+      10.232,
+      1042.2953
+    ]
+  },
+  {
+    "key": "mesh_003743",
+    "mesh_index": 3743,
+    "name": "OBJ471_SUB0",
+    "material": "concrete",
+    "node_type": "MESH",
+    "vertices": 5546,
+    "triangles": 3556,
+    "bounds_min": [
+      -356.6039,
+      -0.7322,
+      -978.0909
+    ],
+    "bounds_max": [
+      241.6898,
+      11.0133,
+      -727.9808
+    ]
+  },
+  {
+    "key": "mesh_003744",
+    "mesh_index": 3744,
+    "name": "OBJ8_SUB0",
+    "material": "concrete",
+    "node_type": "MESH",
+    "vertices": 2773,
+    "triangles": 1778,
+    "bounds_min": [
+      132.0396,
+      -0.0679,
+      -771.0674
+    ],
+    "bounds_max": [
+      181.2891,
+      9.0948,
+      -720.7642
+    ]
+  },
+  {
+    "key": "mesh_003745",
+    "mesh_index": 3745,
+    "name": "OBJ7_SUB0",
+    "material": "concrete",
+    "node_type": "MESH",
+    "vertices": 5546,
+    "triangles": 3556,
+    "bounds_min": [
+      119.051,
+      -3.538,
+      10.0563
+    ],
+    "bounds_max": [
+      171.606,
+      6.7047,
+      192.0869
+    ]
+  },
+  {
+    "key": "mesh_004110",
+    "mesh_index": 4110,
+    "name": "OBJ42",
+    "material": "BROAD 4",
+    "node_type": "MESH",
+    "vertices": 36,
+    "triangles": 128,
+    "bounds_min": [
+      -62.5196,
+      -2.8293,
+      435.2842
+    ],
+    "bounds_max": [
+      -38.4956,
+      18.1044,
+      506.0988
+    ]
+  },
+  {
+    "key": "mesh_004111",
+    "mesh_index": 4111,
+    "name": "OBJ41",
+    "material": "BROAD 1",
+    "node_type": "MESH",
+    "vertices": 54,
+    "triangles": 192,
+    "bounds_min": [
+      -64.7673,
+      -2.843,
+      404.6921
+    ],
+    "bounds_max": [
+      -36.4652,
+      18.1112,
+      513.319
+    ]
+  },
+  {
+    "key": "mesh_004133",
+    "mesh_index": 4133,
+    "name": "1ROAD8",
+    "material": "lambert7",
+    "node_type": "MESH",
+    "vertices": 1584,
+    "triangles": 1792,
+    "bounds_min": [
+      -355.0479,
+      -2.2021,
+      -576.2946
+    ],
+    "bounds_max": [
+      -88.6387,
+      1.7144,
+      336.543
+    ]
+  },
+  {
+    "key": "mesh_004134",
+    "mesh_index": 4134,
+    "name": "1ROAD7",
+    "material": "lambert6",
+    "node_type": "MESH",
+    "vertices": 2376,
+    "triangles": 2688,
+    "bounds_min": [
+      -349.3997,
+      -2.209,
+      -575.5475
+    ],
+    "bounds_max": [
+      -82.8017,
+      1.6948,
+      327.5884
+    ]
+  },
+  {
+    "key": "mesh_004148",
+    "mesh_index": 4148,
+    "name": "1ROAD6",
+    "material": "lambert4",
+    "node_type": "MESH",
+    "vertices": 2871,
+    "triangles": 3248,
+    "bounds_min": [
+      -511.2563,
+      -2.2178,
+      -804.2143
+    ],
+    "bounds_max": [
+      -86.5093,
+      2.0511,
+      323.4271
+    ]
+  },
+  {
+    "key": "mesh_004149",
+    "mesh_index": 4149,
+    "name": "1ROAD5",
+    "material": "lambert3",
+    "node_type": "MESH",
+    "vertices": 1683,
+    "triangles": 1904,
+    "bounds_min": [
+      -524.1996,
+      -2.2217,
+      -824.5641
+    ],
+    "bounds_max": [
+      -90.3974,
+      2.1011,
+      317.7953
+    ]
+  },
+  {
+    "key": "mesh_004150",
+    "mesh_index": 4150,
+    "name": "1ROAD4",
+    "material": "lambert2",
+    "node_type": "MESH",
+    "vertices": 3069,
+    "triangles": 3472,
+    "bounds_min": [
+      -615.34,
+      -2.2158,
+      -1050.1737
+    ],
+    "bounds_max": [
+      -89.0869,
+      2.5693,
+      309.7573
+    ]
+  },
+  {
+    "key": "mesh_004170",
+    "mesh_index": 4170,
+    "name": "OBJ128",
+    "material": "Street Light",
+    "node_type": "MESH",
+    "vertices": 1436,
+    "triangles": 2094,
+    "bounds_min": [
+      -385.088,
+      2.0474,
+      -756.5081
+    ],
+    "bounds_max": [
+      -383.7114,
+      7.1582,
+      -756.2596
+    ]
+  },
+  {
+    "key": "mesh_004177",
+    "mesh_index": 4177,
+    "name": "1ROAD3_SUB84",
+    "material": "fence4",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 4,
+    "bounds_min": [
+      749.4084,
+      -0.7427,
+      1178.4374
+    ],
+    "bounds_max": [
+      750.8917,
+      0.8952,
+      1178.488
+    ]
+  },
+  {
+    "key": "mesh_004178",
+    "mesh_index": 4178,
+    "name": "1ROAD3_SUB83",
+    "material": "fence2",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 4,
+    "bounds_min": [
+      736.3404,
+      -1.1675,
+      1177.9918
+    ],
+    "bounds_max": [
+      743.3901,
+      0.7742,
+      1178.2322
+    ]
+  },
+  {
+    "key": "mesh_004179",
+    "mesh_index": 4179,
+    "name": "1ROAD3_SUB82",
+    "material": "fence1",
+    "node_type": "MESH",
+    "vertices": 25,
+    "triangles": 30,
+    "bounds_min": [
+      743.3901,
+      -0.846,
+      1178.2322
+    ],
+    "bounds_max": [
+      770.3992,
+      0.9037,
+      1197.5717
+    ]
+  },
+  {
+    "key": "mesh_004180",
+    "mesh_index": 4180,
+    "name": "1ROAD3_SUB81",
+    "material": "fence",
+    "node_type": "MESH",
+    "vertices": 4,
+    "triangles": 4,
+    "bounds_min": [
+      747.8755,
+      -0.7631,
+      1178.3851
+    ],
+    "bounds_max": [
+      749.4084,
+      0.851,
+      1178.4374
+    ]
+  },
+  {
+    "key": "mesh_004181",
+    "mesh_index": 4181,
+    "name": "1ROAD3_SUB78",
+    "material": "METAL_CHAIR02",
+    "node_type": "MESH",
+    "vertices": 16,
+    "triangles": 16,
+    "bounds_min": [
+      765.034,
+      -0.3333,
+      1184.3589
+    ],
+    "bounds_max": [
+      766.1409,
+      -0.0584,
+      1186.2679
+    ]
+  },
+  {
+    "key": "mesh_004182",
+    "mesh_index": 4182,
+    "name": "1ROAD3_SUB77",
+    "material": "METAL_CHAIR01",
+    "node_type": "MESH",
+    "vertices": 24,
+    "triangles": 24,
+    "bounds_min": [
+      766.0038,
+      -0.0893,
+      1184.392
+    ],
+    "bounds_max": [
+      766.4925,
+      0.3779,
+      1186.2793
+    ]
+  },
+  {
+    "key": "mesh_004183",
+    "mesh_index": 4183,
+    "name": "1ROAD3_SUB76",
+    "material": "METAL_CHAIR",
+    "node_type": "MESH",
+    "vertices": 24,
+    "triangles": 24,
+    "bounds_min": [
+      764.837,
+      -0.0965,
+      1184.3522
+    ],
+    "bounds_max": [
+      766.0677,
+      -0.0584,
+      1186.2655
+    ]
+  },
+  {
+    "key": "mesh_004184",
+    "mesh_index": 4184,
+    "name": "1ROAD3_SUB73",
+    "material": "Sumele_Shoe",
+    "node_type": "MESH",
+    "vertices": 33,
+    "triangles": 50,
+    "bounds_min": [
+      758.4457,
+      -2.6574,
+      1185.8368
+    ],
+    "bounds_max": [
+      758.5036,
+      -2.495,
+      1185.9633
+    ]
+  },
+  {
+    "key": "mesh_004185",
+    "mesh_index": 4185,
+    "name": "1ROAD3_SUB53",
+    "material": "rail",
+    "node_type": "MESH",
+    "vertices": 9,
+    "triangles": 10,
+    "bounds_min": [
+      748.2891,
+      3.8931,
+      1194.192
+    ],
+    "bounds_max": [
+      752.3529,
+      4.1714,
+      1195.5403
+    ]
+  },
+  {
+    "key": "mesh_004186",
+    "mesh_index": 4186,
+    "name": "1ROAD3_SUB46",
+    "material": "RAIL2",
+    "node_type": "MESH",
+    "vertices": 17,
+    "triangles": 18,
+    "bounds_min": [
+      748.1061,
+      -0.1582,
+      1183.8911
+    ],
+    "bounds_max": [
+      762.9094,
+      0.7716,
+      1188.1337
+    ]
+  },
+  {
+    "key": "mesh_004187",
+    "mesh_index": 4187,
+    "name": "1ROAD3_SUB37",
+    "material": "sculpture",
+    "node_type": "MESH",
+    "vertices": 6,
+    "triangles": 8,
+    "bounds_min": [
+      758.4001,
+      -1.5736,
+      1186.7885
+    ],
+    "bounds_max": [
+      759.1772,
+      0.4509,
+      1187.135
+    ]
+  },
+  {
+    "key": "mesh_004188",
+    "mesh_index": 4188,
+    "name": "1ROAD3_SUB19",
+    "material": "chair1",
+    "node_type": "MESH",
+    "vertices": 24,
+    "triangles": 32,
+    "bounds_min": [
+      760.6846,
+      0.264,
+      1184.3905
+    ],
+    "bounds_max": [
+      761.8646,
+      0.2731,
+      1186.0045
+    ]
+  },
+  {
+    "key": "mesh_004189",
+    "mesh_index": 4189,
+    "name": "1ROAD3_SUB18",
+    "material": "chair",
+    "node_type": "MESH",
+    "vertices": 16,
+    "triangles": 16,
+    "bounds_min": [
+      760.6886,
+      0.4188,
+      1184.2003
+    ],
+    "bounds_max": [
+      761.8606,
+      0.7596,
+      1186.1947
+    ]
+  },
+  {
+    "key": "mesh_004190",
+    "mesh_index": 4190,
+    "name": "1ROAD3_SUB15",
+    "material": "YELLOWCHAIR01_2",
+    "node_type": "MESH",
+    "vertices": 32,
+    "triangles": 32,
+    "bounds_min": [
+      760.6978,
+      0.4374,
+      1184.4299
+    ],
+    "bounds_max": [
+      761.8546,
+      0.4468,
+      1185.9651
+    ]
+  },
+  {
+    "key": "mesh_004191",
+    "mesh_index": 4191,
+    "name": "1ROAD3_SUB14",
+    "material": "YELLOWCHAIR01_1",
+    "node_type": "MESH",
+    "vertices": 312,
+    "triangles": 320,
+    "bounds_min": [
+      760.663,
+      0.2616,
+      1184.1779
+    ],
+    "bounds_max": [
+      761.8862,
+      0.7596,
+      1186.2172
+    ]
+  },
+  {
+    "key": "mesh_004192",
+    "mesh_index": 4192,
+    "name": "1ROAD3_SUB12",
+    "material": "YELLO",
+    "node_type": "MESH",
+    "vertices": 768,
+    "triangles": 928,
+    "bounds_min": [
+      760.663,
+      -0.1582,
+      1184.2976
+    ],
+    "bounds_max": [
+      761.8862,
+      0.4471,
+      1186.0974
+    ]
+  },
+  {
+    "key": "mesh_004193",
+    "mesh_index": 4193,
+    "name": "1ROAD3_SUB9",
+    "material": "table",
+    "node_type": "MESH",
+    "vertices": 100,
+    "triangles": 100,
+    "bounds_min": [
+      760.4424,
+      -0.1582,
+      1184.6871
+    ],
+    "bounds_max": [
+      762.1506,
+      0.5727,
+      1185.5817
+    ]
+  },
+  {
+    "key": "mesh_004194",
+    "mesh_index": 4194,
+    "name": "1ROAD3_SUB0",
+    "material": "POT",
+    "node_type": "MESH",
+    "vertices": 234,
+    "triangles": 312,
+    "bounds_min": [
+      743.4246,
+      -2.5494,
+      1185.5088
+    ],
+    "bounds_max": [
+      766.6782,
+      1.2179,
+      1196.2388
+    ]
+  }
+]
