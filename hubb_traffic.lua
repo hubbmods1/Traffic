@@ -1,7 +1,7 @@
--- HUBB Traffic v0.7 (lane graph + obstacle sensing + driving styles): loads the recorded graph (hubb_graph.txt), routes cars between destinations (A*), drives them with pure pursuit.
+-- HUBB Traffic v0.8 (lane graph + obstacle sensing + parking targets + driving styles): routes cars between destinations (A*) and drives them with pure pursuit.
 -- Falls back to the fast_lane seed loop if no graph file exists.
 local SEED = require('nodes_seed')
-local FILE = ac.getFolder(ac.FolderID.Documents) .. '/Assetto Corsa/hubb_graph.txt'
+local RECORDED = ac.getFolder(ac.FolderID.Documents) .. '/Assetto Corsa/hubb_graph.txt'
 local STEER_SIGN, MAX_STEER_RAD, WHEELBASE = -1, 0.55, 2.85
 local V_MIN, LANE_OFFSET, MAX_CARS = 3.0, 1.8, 4
 local STYLES = {
@@ -15,10 +15,10 @@ local function clamp(v, a, b) return math.max(a, math.min(b, v)) end
 local function fin(x, d) if type(x) == 'number' and x == x and math.abs(x) < 1e6 then return x end return d end
 
 -- ---------- graph ----------
--- Sources, first found wins: graph_auto.txt (next to this script; whole-map graph, two-way roads),
--- Documents/Assetto Corsa/hubb_graph.txt (your recording, one-way), fast_lane seed loop.
+-- Prefer the user's recorded graph so recorder output can extend or replace the bundled map.
+-- Fall back to the bundled whole-map lane graph, then the small seed loop.
 local AUTO = ac.getFolder(ac.FolderID.ScriptOrigin) .. '/graph_auto.txt'
-local G = { pts = {}, adj = {}, dests = {}, spacing = 6, main = {}, cell = {} }
+local G = { pts = {}, adj = {}, dests = {}, spots = {}, spacing = 6, main = {}, cell = {} }
 local CELL = 60
 local function addEdge(a, b) G.adj[a][#G.adj[a] + 1] = b end
 local function addBoth(a, b) addEdge(a, b); addEdge(b, a) end
@@ -77,6 +77,12 @@ local function loadRecorded(txt)
       if #list > 1 then addEdge(list[#list - 1], #G.pts) end
     elseif t[1] == 'D' then
       G.dests[#G.dests + 1] = { type = t[2], name = t[3], pos = vec3(tonumber(t[4]), tonumber(t[5]), tonumber(t[6])) }
+    elseif t[1] == 'P' then
+      G.spots[#G.spots + 1] = {
+        type = 'parking', name = 'Spot' .. (#G.spots + 1),
+        pos = vec3(tonumber(t[2]), tonumber(t[3]), tonumber(t[4])),
+        dir = vec3(tonumber(t[5]), 0, tonumber(t[6]))
+      }
     end
   end
   for _, si in ipairs(order) do
@@ -118,20 +124,25 @@ local function nearestGraphNode(pos, mainOnly)
 end
 
 local function buildGraph()
-  G = { pts = {}, adj = {}, dests = {}, spacing = 6, main = {}, cell = {} }
+  G = { pts = {}, adj = {}, dests = {}, spots = {}, spacing = 6, main = {}, cell = {} }
   local src
-  local txt = io.load(AUTO)
-  if txt and #txt > 100 then loadAuto(txt); src = G.lanes and 'graph_auto.txt (lane graph)' or 'graph_auto.txt'
+  local txt = io.load(RECORDED)
+  if txt and #txt > 100 then loadRecorded(txt); src = 'recorded hubb_graph.txt (one-way)'
   else
-    txt = io.load(ac.getFolder(ac.FolderID.Documents) .. '/Assetto Corsa/hubb_graph.txt')
-    if txt then loadRecorded(txt); src = 'recorded hubb_graph.txt (one-way)' end
+    txt = io.load(AUTO)
+    if txt and #txt > 100 then loadAuto(txt); src = G.lanes and 'graph_auto.txt (lane graph)' or 'graph_auto.txt' end
   end
   if #G.pts == 0 then
+    G.dests, G.spots = {}, {}
     for i, n in ipairs(SEED) do G.pts[i] = vec3(n[1], n[2], n[3]); G.adj[i] = {} end
     for i = 1, #SEED do addEdge(i, i % #SEED + 1) end
     src = 'fast_lane loop (no graph file found)'
   end
   indexGraph()
+  for _, p in ipairs(G.spots) do
+    local node = nearestGraphNode(p.pos, true)
+    if node and G.isMain[node] then G.dests[#G.dests + 1] = { type = p.type, name = p.name, node = node, pos = p.pos, dir = p.dir } end
+  end
   if G.lanes then LANE_OFFSET = 0 end        -- lane graph already sits in the right-hand lane
   for _, d in ipairs(G.dests) do if not d.node then d.node = nearestGraphNode(d.pos, true) end end
   local good = {}
@@ -227,6 +238,14 @@ local function planRoute(b, fromNode)
       if nodes and #nodes > 3 then
         b.path = {}; for _, n in ipairs(nodes) do b.path[#b.path + 1] = G.pts[n] end
         local P, N = b.path, #b.path
+        if d.pos and d.pos:distance(P[#P]) <= 16 then
+          if d.dir and d.dir:length() > 0.01 then
+            local approach = d.pos - d.dir:normalize() * 4
+            if approach:distance(P[#P]) > 1 then P[#P + 1] = approach end
+          end
+          if d.pos:distance(P[#P]) > 1 then P[#P + 1] = d.pos end
+          N = #P
+        end
         b.curv, b.cum = {}, { 0 }
         for k = 1, N do
           local a, m, e = P[math.max(1, k - 2)], P[k], P[math.min(N, k + 2)]
@@ -368,7 +387,8 @@ function script.windowMain(dt)
   if ui.button('Place AI cars on the graph', vec2(-0.1, 26)) then pendingPlace = true end
   if ui.button('Reload graph file', vec2(-0.1, 22)) then buildGraph() end
   ui.separator()
-  if ui.checkbox('Flip steering sign (ticked = default)', STEER_SIGN < 0) then STEER_SIGN = -STEER_SIGN end
+  local flipSteering, flipChanged = ui.checkbox('Flip steering sign (ticked = default)', STEER_SIGN < 0)
+  if flipChanged then STEER_SIGN = flipSteering and -1 or 1 end
   MAX_STEER_RAD = ui.slider('Steer lock (rad)', MAX_STEER_RAD, 0.1, 0.8, '%.2f')
   LANE_OFFSET = ui.slider('Lane offset right (m)', LANE_OFFSET, -3, 3, '%.1f')
   MAX_CARS = math.floor(ui.slider('Controlled AI cars', MAX_CARS, 1, 8, '%.0f') + 0.5)
